@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 import clsx from 'clsx'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 const navLinks = [
   { label: 'La Casa', href: '/villa' },
@@ -21,6 +22,7 @@ export default function Navbar() {
   const [isMobileOpen, setIsMobileOpen] = useState(false)
   const pathname = usePathname()
   const isHome = pathname === '/'
+  const { lang, setLang } = useLanguage()
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 60)
@@ -63,7 +65,7 @@ export default function Navbar() {
               href="/"
               className={clsx('font-serif text-xl tracking-wide transition-colors duration-200', logoColor)}
             >
-              Casa Charlie
+              Casa Laura
             </Link>
 
             {/* Desktop Nav */}
@@ -87,6 +89,18 @@ export default function Navbar() {
 
             {/* CTA + Mobile Toggle */}
             <div className="flex items-center gap-4">
+              <button
+                onClick={() => setLang(lang === 'it' ? 'en' : 'it')}
+                className={clsx(
+                  'text-xs font-medium tracking-widest uppercase transition-colors duration-200 px-2 py-1 border',
+                  isHome && !isScrolled
+                    ? 'border-white/40 text-white/80 hover:border-white hover:text-white'
+                    : 'border-sand-dark text-stone hover:border-ocean hover:text-ocean'
+                )}
+              >
+                {lang === 'it' ? 'EN' : 'IT'}
+              </button>
+
               <Link
                 href="/book"
                 className={clsx(
@@ -118,7 +132,7 @@ export default function Navbar() {
       )}>
         <div className="flex items-center justify-between h-18 px-4 sm:px-6 border-b border-sand-dark">
           <Link href="/" className="font-serif text-xl text-ocean">
-            Casa Charlie
+            Casa Laura
           </Link>
           <button
             onClick={() => setIsMobileOpen(false)}

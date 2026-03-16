@@ -20,7 +20,7 @@ export default function ExploreSardinia() {
       <div>
         <div className="flex items-center justify-between mb-8">
           <div>
-            <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Nelle vicinanze</p>
+            <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Porto Taverna e dintorni</p>
             <h3 className="font-serif text-display-sm text-ocean">Le spiagge più belle</h3>
           </div>
           <Link href="/explore#beaches" className="hidden sm:block btn-ghost text-xs">

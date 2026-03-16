@@ -1,15 +1,18 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BedDouble, Bath, Users, Waves, MapPin } from 'lucide-react'
+import { BedDouble, Bath, Users, MapPin } from 'lucide-react'
 import BookingWidget from '@/components/BookingWidget'
 import AmenityGrid from '@/components/AmenityGrid'
 import CTASection from '@/components/CTASection'
+import VillaDescription from '@/components/VillaDescription'
+import VillaNeighborhood from '@/components/VillaNeighborhood'
+import VillaSubtitle from '@/components/VillaSubtitle'
 import listingData from '@/data/listingData.json'
 
 export const metadata: Metadata = {
   title: 'La Casa',
-  description: `${listingData.rooms.bedrooms} camere, ${listingData.rooms.bathrooms} bagno, terrazzo con BBQ e vista mare panoramica. Scopri ogni dettaglio di Casa Charlie.`,
+  description: `${listingData.rooms.bedrooms} camere, ${listingData.rooms.bathrooms} bagno, terrazza coperta con vista sulle colline. Scopri ogni dettaglio di Casa Laura a Porto Taverna.`,
 }
 
 export default function VillaPage() {
@@ -20,7 +23,7 @@ export default function VillaPage() {
         <div className="absolute inset-0">
           <Image
             src={listingData.images.gallery[1].url}
-            alt="Casa Charlie exterior"
+            alt="Casa Laura esterno"
             fill
             priority
             className="object-cover object-center"
@@ -34,7 +37,7 @@ export default function VillaPage() {
             <span>{listingData.location.city}, {listingData.location.region}</span>
           </div>
           <h1 className="font-serif text-2xl sm:text-display-lg lg:text-display-xl text-white">{listingData.title}</h1>
-          <p className="text-white/80 text-sm sm:text-lg mt-2">{listingData.subtitle}</p>
+          <VillaSubtitle />
         </div>
       </section>
 
@@ -46,7 +49,7 @@ export default function VillaPage() {
               { icon: BedDouble, value: listingData.rooms.bedrooms, label: 'Camere' },
               { icon: Bath, value: listingData.rooms.bathrooms, label: 'Bagno' },
               { icon: Users, value: listingData.rooms.maxGuests, label: 'Ospiti max' },
-              { icon: Waves, value: '300m', label: 'Dalla spiaggia' },
+              { icon: MapPin, value: '2,1 km', label: 'Dalla spiaggia' },
             ].map(({ icon: Icon, value, label }) => (
               <div key={label} className="flex items-center gap-3 py-4 px-4 sm:py-6 sm:px-8">
                 <Icon size={20} className="text-sunset flex-shrink-0" />
@@ -69,13 +72,9 @@ export default function VillaPage() {
               {/* About */}
               <div>
                 <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">La Casa</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Casa Charlie</h2>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">Casa Laura</h2>
                 <div className="divider" />
-                <div className="prose prose-sm text-stone space-y-4">
-                  {listingData.description.full.split('\n\n').map((para, i) => (
-                    <p key={i} className="leading-relaxed">{para}</p>
-                  ))}
-                </div>
+                <VillaDescription />
               </div>
 
               {/* Bedrooms */}
@@ -126,7 +125,7 @@ export default function VillaPage() {
                 <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Posizione</p>
                 <h2 className="font-serif text-display-sm text-ocean mb-6">Il quartiere</h2>
                 <div className="divider" />
-                <p className="text-stone text-sm leading-relaxed mb-6">{listingData.description.neighborhood}</p>
+                <VillaNeighborhood />
                 <div className="relative aspect-video bg-sand-dark overflow-hidden">
                   <iframe
                     src={`https://maps.google.com/maps?q=${listingData.location.coordinates.lat},${listingData.location.coordinates.lng}&z=13&output=embed`}

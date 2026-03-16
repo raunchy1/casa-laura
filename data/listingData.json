@@ -1,460 +1,253 @@
 {
-  "title": "Casa Charlie",
-  "subtitle": "Vista mare a 2 passi dalla spiaggia – Costa Rei",
-  "tagline": "La tua vacanza all'insegna della tranquillità",
+  "title": "Casa Laura",
+  "tagline": {
+    "it": "Il tuo rifugio sardo a Porto Taverna",
+    "en": "Your Sardinian retreat in Porto Taverna"
+  },
+  "subtitle": {
+    "it": "Appartamento con terrazza · Porto Taverna, Olbia, Sardegna",
+    "en": "Apartment with terrace · Porto Taverna, Olbia, Sardinia"
+  },
+  "airbnbUrl": "https://www.airbnb.it/",
   "location": {
-    "address": "Via delle Agavi / Via delle Tamerici",
-    "city": "Costa Rei",
+    "city": "Porto Taverna",
     "region": "Sardegna",
     "country": "Italia",
-    "countryCode": "IT",
     "coordinates": {
-      "lat": 39.2641,
-      "lng": 9.5763
-    },
-    "mapUrl": "https://maps.google.com/?q=Costa+Rei+Sardegna+Italia"
-  },
-  "airbnbUrl": "https://www.airbnb.it/rooms/1618165671865799111",
-  "description": {
-    "short": "Porzione al primo piano di villetta caposchiera a Costa Rei a 300 metri dalla spiaggia, con spettacolare vista mare su uno dei tratti di costa più belli e rinomati della Sardegna. Appena ristrutturata e dotata di tutti i confort.",
-    "full": "Casa Charlie a Costa Rei è situata al primo piano di una villetta caposchiera di cui è appena stata ultimata la ristrutturazione.\n\nUna soluzione unica: dista poco più di 300 metri dalla rinomata spiaggia di Rei Marina (raggiungibile quindi a piedi in pochissimi minuti) ed insieme, essendo al primo piano, permette di godere dall'ampio terrazzo di una spettacolare vista mare su uno dei tratti di costa più belli della Sardegna.\nIl tutto in un complesso di piccole villette indipendenti che garantiscono privacy e tranquillità.\n\nÈ dotata di ampio giardino privato con doccia esterna.\nA 50 metri si trova il parcheggio riservato dove parcheggiare l'auto per poi poterla anche dimenticare: a due passi infatti si trovano tutti i servizi essenziali per la tua vacanza.",
-    "house": "Zona giorno con SMART TV, aria condizionata, cassa acustica Bluetooth. Nello stesso spazio è presente un comodo divano letto matrimoniale. Dall'ampio terrazzo attrezzato con BBQ e tavolo si gode una spettacolare vista mare. Cucina completamente attrezzata: forno a microonde, macchina del caffè a capsule, frigorifero, congelatore, tostapane. Camera matrimoniale con cassettiere, armadio a giorno, cassaforte, TV e vista mare. Cameretta con letto a castello. Bagno completo con doccia. WiFi dedicato in tutti gli ambienti.",
-    "neighborhood": "Casa Charlie si trova nella parte nord di Costa Rei (Rei Marina), zona caratterizzata da spiaggia amplissima, bianca e molto fine. Il mare cristallino è dolcemente degradante, ideale per i bambini. Letteralmente a due passi dalla casa, in piazzetta Rei Marina, si trovano tutti i servizi essenziali: supermercato, ristorante/pizzeria, bar, gelateria, tabaccheria, farmacia, pescheria, pasticceria, campi da tennis e da padel e altri negozi."
+      "lat": 40.7956,
+      "lng": 9.6619
+    }
   },
   "rooms": {
     "bedrooms": 2,
-    "beds": 3,
     "bathrooms": 1,
     "maxGuests": 4,
     "bedroomDetails": [
       {
         "name": "Camera matrimoniale",
-        "description": "Camera matrimoniale con cassettiere, armadio a giorno, cassaforte, Smart TV e vista mare. Fornitura completa di lenzuola e federe.",
-        "bedType": "Matrimoniale",
-        "floor": 1
+        "bedType": "Letto matrimoniale",
+        "floor": 1,
+        "description": "Camera spaziosa con letto matrimoniale, aria condizionata, armadio e accesso diretto alla terrazza."
       },
       {
-        "name": "Cameretta",
-        "description": "Cameretta con letto a castello, cassettiera e piccolo armadio a giorno. Ideale per bambini o ragazzi. Fornitura completa di lenzuola e federe.",
-        "bedType": "Letto a castello",
-        "floor": 1
-      },
-      {
-        "name": "Divano letto",
-        "description": "Comodo divano letto matrimoniale nella zona giorno, ideale per due ospiti aggiuntivi.",
-        "bedType": "Divano letto",
-        "floor": 1
+        "name": "Camera doppia",
+        "bedType": "Due letti singoli",
+        "floor": 1,
+        "description": "Camera luminosa con due letti singoli, aria condizionata e armadio."
       }
+    ]
+  },
+  "description": {
+    "short": {
+      "it": "Casa Laura è un appartamento accogliente a soli 2,1 km dalla spiaggia di Porto Taverna. Con 2 camere, soggiorno open space con cucina attrezzata e splendida terrazza con vista sulle colline sarde.",
+      "en": "Casa Laura is a welcoming apartment just 2.1 km from Porto Taverna beach. With 2 bedrooms, open-plan living room with equipped kitchen and a beautiful terrace with views over the Sardinian hills."
+    },
+    "full": {
+      "it": "Casa Laura si trova a Porto Taverna, una delle zone più belle e tranquille del nord Sardegna, a soli 2,1 km dalla spiaggia.\n\nL'appartamento si trova al piano superiore di una tipica villetta sarda ed è dotato di 2 camere da letto (una matrimoniale e una doppia), un soggiorno con cucina open space completamente attrezzata, un bagno con bidè, doccia e lavatrice.\n\nIl vero cuore della casa è la splendida terrazza coperta con vista sulle colline verdi — perfetta per colazioni all'aperto, aperitivi al tramonto o cene rilassanti. L'appartamento è dotato di aria condizionata, Wi-Fi gratuito, TV, frigorifero e macchina del caffè.\n\nIncluso nel soggiorno: asciugamani e lenzuola. Noleggio biciclette e auto disponibile in loco.",
+      "en": "Casa Laura is located in Porto Taverna, one of the most beautiful and peaceful areas of northern Sardinia, just 2.1 km from the beach.\n\nThe apartment is on the upper floor of a typical Sardinian villa and features 2 bedrooms (one double and one twin), a living room with fully equipped open-plan kitchen, and a bathroom with bidet, shower and washing machine.\n\nThe true heart of the home is the stunning covered terrace with views over the green hills — perfect for outdoor breakfasts, sunset aperitivos or relaxing dinners. The apartment has air conditioning, free Wi-Fi, TV, refrigerator and coffee machine.\n\nIncluded in the stay: towels and bed linen. Bike rental and car rental available nearby."
+    },
+    "house": {
+      "it": "L'appartamento si trova al piano superiore di una villetta tipica sarda, circondato dal verde. La terrazza coperta è il fiore all'occhiello: con vista sulle colline e atmosfera autentica, è il posto ideale per rilassarsi dopo una giornata in spiaggia.",
+      "en": "The apartment is on the upper floor of a typical Sardinian villa, surrounded by greenery. The covered terrace is the jewel in the crown: with views over the hills and an authentic atmosphere, it's the perfect place to unwind after a day at the beach."
+    },
+    "neighborhood": {
+      "it": "Porto Taverna è una piccola frazione vicino a San Teodoro e Olbia, immersa in uno dei tratti di costa più belli del Mediterraneo. La spiaggia principale è raggiungibile a piedi. A 4,4 km si trova l'iconica Isola di Tavolara. L'aeroporto di Olbia Costa Smeralda dista solo 14 km.",
+      "en": "Porto Taverna is a small village near San Teodoro and Olbia, nestled in one of the most beautiful stretches of Mediterranean coastline. The main beach is reachable on foot. The iconic Tavolara island is 4.4 km away. Olbia Costa Smeralda airport is only 14 km away."
+    }
+  },
+  "pricing": {
+    "basePrice": 110,
+    "currency": "EUR",
+    "cleaningFee": 60,
+    "serviceFee": 25,
+    "minimumNights": 3,
+    "seasonalPricing": [
+      { "season": "Bassa stagione", "months": [1, 2, 3, 10, 11, 12], "price": 80 },
+      { "season": "Media stagione", "months": [4, 5, 6, 9], "price": 110 },
+      { "season": "Alta stagione", "months": [7, 8], "price": 160 }
     ]
   },
   "amenities": [
-    {
-      "id": "wifi",
-      "name": "WiFi dedicato",
-      "category": "technology",
-      "icon": "Wifi"
-    },
-    {
-      "id": "ac",
-      "name": "Aria condizionata",
-      "category": "comfort",
-      "icon": "Wind"
-    },
-    {
-      "id": "smart-tv",
-      "name": "Smart TV",
-      "category": "technology",
-      "icon": "Tv"
-    },
-    {
-      "id": "sea-view",
-      "name": "Vista mare",
-      "category": "view",
-      "icon": "Eye"
-    },
-    {
-      "id": "terrace",
-      "name": "Terrazzo con BBQ",
-      "category": "outdoor",
-      "icon": "Sun"
-    },
-    {
-      "id": "kitchen",
-      "name": "Cucina completamente attrezzata",
-      "category": "kitchen",
-      "icon": "UtensilsCrossed"
-    },
-    {
-      "id": "parking",
-      "name": "Parcheggio riservato",
-      "category": "transport",
-      "icon": "Car"
-    },
-    {
-      "id": "coffee",
-      "name": "Macchina caffè a capsule",
-      "category": "kitchen",
-      "icon": "Coffee"
-    },
-    {
-      "id": "washer",
-      "name": "Lavatrice",
-      "category": "laundry",
-      "icon": "WashingMachine"
-    },
-    {
-      "id": "bbq",
-      "name": "BBQ esterno",
-      "category": "outdoor",
-      "icon": "Flame"
-    },
-    {
-      "id": "garden",
-      "name": "Giardino privato con doccia",
-      "category": "outdoor",
-      "icon": "Leaf"
-    },
-    {
-      "id": "bluetooth",
-      "name": "Cassa Bluetooth",
-      "category": "technology",
-      "icon": "Music"
-    },
-    {
-      "id": "linens",
-      "name": "Lenzuola e asciugamani inclusi",
-      "category": "comfort",
-      "icon": "BedDouble"
-    },
-    {
-      "id": "safe",
-      "name": "Cassaforte in camera",
-      "category": "security",
-      "icon": "Lock"
-    },
-    {
-      "id": "microwave",
-      "name": "Forno a microonde",
-      "category": "kitchen",
-      "icon": "Zap"
-    },
-    {
-      "id": "fridge",
-      "name": "Frigorifero e congelatore",
-      "category": "kitchen",
-      "icon": "Zap"
-    },
-    {
-      "id": "crib",
-      "name": "Culla disponibile su richiesta",
-      "category": "comfort",
-      "icon": "BedDouble"
-    },
-    {
-      "id": "tennis",
-      "name": "Racchette da tennis su richiesta",
-      "category": "outdoor",
-      "icon": "Sun"
-    }
+    { "id": "wifi", "name": "WiFi gratuito", "icon": "Wifi", "category": "tecnologia" },
+    { "id": "ac", "name": "Aria condizionata", "icon": "Wind", "category": "comfort" },
+    { "id": "kitchen", "name": "Cucina attrezzata", "icon": "ChefHat", "category": "cucina" },
+    { "id": "washer", "name": "Lavatrice", "icon": "WashingMachine", "category": "lavatrice" },
+    { "id": "terrace", "name": "Terrazza coperta", "icon": "Sun", "category": "esterni" },
+    { "id": "parking", "name": "Parcheggio gratuito", "icon": "Car", "category": "trasporti" },
+    { "id": "towels", "name": "Asciugamani inclusi", "icon": "Layers", "category": "lavatrice" },
+    { "id": "linen", "name": "Lenzuola incluse", "icon": "BedDouble", "category": "comfort" },
+    { "id": "tv", "name": "Smart TV", "icon": "Tv", "category": "tecnologia" },
+    { "id": "fridge", "name": "Frigorifero", "icon": "Refrigerator", "category": "cucina" },
+    { "id": "coffee", "name": "Macchina del caffè", "icon": "Coffee", "category": "cucina" },
+    { "id": "balcony", "name": "Balcone", "icon": "Building2", "category": "esterni" },
+    { "id": "garden", "name": "Giardino condiviso", "icon": "TreePine", "category": "esterni" },
+    { "id": "bikerental", "name": "Noleggio biciclette", "icon": "Bike", "category": "trasporti" },
+    { "id": "kettle", "name": "Ibric elettrico", "icon": "Zap", "category": "cucina" },
+    { "id": "mountainview", "name": "Vista sulle colline", "icon": "Mountain", "category": "vista" }
   ],
   "images": {
-    "hero": "/images/federico-di-dio-photography-wN_kQGos-CA-unsplash.jpg",
+    "hero": "/images/4d5e5fc6-4ed4-4f5a-8219-32a7ccaf2789.jpeg",
     "gallery": [
-      {
-        "id": 1,
-        "url": "/images/converted-files/544b4a72-1aaa-4d5a-8c5e-b425b7378bed_converted.jpg",
-        "alt": "Terrazza con vista mare",
-        "category": "terrazza"
-      },
-      {
-        "id": 2,
-        "url": "/images/converted-files/f731d469-c185-4ebc-8428-bc1ddacc30e0_converted.jpg",
-        "alt": "Terrazza con BBQ e tavolo",
-        "category": "terrazza"
-      },
-      {
-        "id": 3,
-        "url": "/images/converted-files/68c00207-4396-425d-9275-4f8b780d5b56_converted.jpg",
-        "alt": "Terrazza – barbecue con vista mare",
-        "category": "terrazza"
-      },
-      {
-        "id": 4,
-        "url": "/images/converted-files/b7524943-b54a-4b1d-b36b-8d1896d033b1_converted.jpg",
-        "alt": "Terrazza ampia con tavolo e sedie",
-        "category": "terrazza"
-      },
-      {
-        "id": 5,
-        "url": "/images/converted-files/946721c2-37bc-4900-a2dc-6d2d24d424a6_converted.jpg",
-        "alt": "Camera matrimoniale",
-        "category": "camera"
-      },
-      {
-        "id": 6,
-        "url": "/images/converted-files/3517251a-cb1c-4793-8753-79de562c1fd7_converted.jpg",
-        "alt": "Camera matrimoniale – letto e TV",
-        "category": "camera"
-      },
-      {
-        "id": 7,
-        "url": "/images/converted-files/85ff884f-1e48-44aa-b4ec-e7bfeea6edf5_converted.jpg",
-        "alt": "Vista mare dalla camera",
-        "category": "vista"
-      },
-      {
-        "id": 8,
-        "url": "/images/converted-files/67be425b-fb5b-42de-98b8-47e4e1f91bfe_converted.jpg",
-        "alt": "Soggiorno con divano e decorazioni marine",
-        "category": "soggiorno"
-      },
-      {
-        "id": 9,
-        "url": "/images/converted-files/2be8b2d6-3e7b-4a8d-ba4e-4033c55c8a9a_converted.jpg",
-        "alt": "Zona giorno open space con cucina",
-        "category": "soggiorno"
-      },
-      {
-        "id": 10,
-        "url": "/images/converted-files/04181f9e-3be0-46cd-b57f-aad6a3f85db0_converted.jpg",
-        "alt": "Soggiorno – credenza con Smart TV",
-        "category": "soggiorno"
-      },
-      {
-        "id": 11,
-        "url": "/images/converted-files/52c239ca-9f48-40bd-bc03-0531b9e8bf6d_converted.jpg",
-        "alt": "Cucina – piano cottura a gas",
-        "category": "cucina"
-      },
-      {
-        "id": 12,
-        "url": "/images/converted-files/faf51d58-07ff-4386-b0d2-441b877398f6_converted.jpg",
-        "alt": "Cucina – microonde e ripiani",
-        "category": "cucina"
-      },
-      {
-        "id": 13,
-        "url": "/images/converted-files/63a66a94-3331-43c5-adb7-1aa1c220b224_converted.jpg",
-        "alt": "Cameretta – letto a castello",
-        "category": "cameretta"
-      },
-      {
-        "id": 14,
-        "url": "/images/converted-files/8729f9f6-d5ef-4e5a-801c-7777cf8f4124_converted.jpg",
-        "alt": "Cameretta – letto a castello vista laterale",
-        "category": "cameretta"
-      },
-      {
-        "id": 15,
-        "url": "/images/converted-files/5582fc54-0eb0-48cc-b5a0-0c5d0072823e_converted.jpg",
-        "alt": "Bagno – doccia e sanitari",
-        "category": "bagno"
-      },
-      {
-        "id": 16,
-        "url": "/images/converted-files/5f140200-d458-4a8b-8efb-0c6f946157e1_converted.jpg",
-        "alt": "Bagno – lavandino e specchio",
-        "category": "bagno"
-      },
-      {
-        "id": 17,
-        "url": "/images/converted-files/35e5b15e-a9d7-43e3-8b51-0c5e9e03fb2f_converted.jpg",
-        "alt": "Ingresso e corridoio con decorazioni marine",
-        "category": "ingresso"
-      },
-      {
-        "id": 18,
-        "url": "/images/converted-files/6785676a-7846-4c02-a73b-9fc76657c0bd_converted.jpg",
-        "alt": "Vista aerea – posizione di Casa Charlie vicino alla spiaggia",
-        "category": "vista"
-      }
-    ]
-  },
-  "pricing": {
-    "currency": "EUR",
-    "symbol": "€",
-    "basePrice": 120,
-    "cleaningFee": 60,
-    "serviceFee": 20,
-    "minimumNights": 3,
-    "weekendSurcharge": 1.1,
-    "seasonalPricing": [
-      {
-        "season": "Bassa stagione",
-        "months": [
-          1,
-          2,
-          3,
-          11,
-          12
-        ],
-        "price": 80
-      },
-      {
-        "season": "Media stagione",
-        "months": [
-          4,
-          5,
-          6,
-          9,
-          10
-        ],
-        "price": 110
-      },
-      {
-        "season": "Alta stagione",
-        "months": [
-          7,
-          8
-        ],
-        "price": 160
-      }
+      { "id": 1, "url": "/images/4d5e5fc6-4ed4-4f5a-8219-32a7ccaf2789.jpeg", "alt": "Terrazza con vista sulle colline", "category": "terrazza" },
+      { "id": 2, "url": "/images/e3e94034-000b-4fc1-875b-09a9ff7ae965.jpeg", "alt": "Terrazza coperta con divano e tavolo", "category": "terrazza" },
+      { "id": 3, "url": "/images/99a19615-aa60-45b6-8ac2-f9717ebcb9f3.jpeg", "alt": "Soggiorno open space con cucina", "category": "soggiorno" },
+      { "id": 4, "url": "/images/f47892e8-fba0-450b-9c56-9cc8bbff0d38.jpeg", "alt": "Soggiorno con Smart TV", "category": "soggiorno" },
+      { "id": 5, "url": "/images/0bc2d4c4-ccff-44b1-b4d3-5632b4683f7e.jpeg", "alt": "Camera matrimoniale", "category": "camera" },
+      { "id": 6, "url": "/images/f209882b-56dd-49a8-be79-c2a44d36cc11.jpeg", "alt": "Camera matrimoniale con accesso terrazza", "category": "camera" },
+      { "id": 7, "url": "/images/17883897-867a-4d21-9e68-dfcb64a8fd04.jpeg", "alt": "Camera doppia con due letti singoli", "category": "camera" },
+      { "id": 8, "url": "/images/3a0cb540-830e-42e1-b952-f18aa41bbf04.jpeg", "alt": "Bagno con lavatrice e doccia", "category": "bagno" },
+      { "id": 9, "url": "/images/23861c4e-7d3d-4f3f-979c-a3669772a233.jpeg", "alt": "Esterno casa in stile sardo", "category": "esterno" },
+      { "id": 10, "url": "/images/426ad56a-cd39-44ac-8bd2-815443882226.jpeg", "alt": "Esterno casa al tramonto", "category": "esterno" },
+      { "id": 11, "url": "/images/da2651b6-39c6-4df0-ac47-2d1faf494317.jpeg", "alt": "Vista sulle colline sarde", "category": "vista" }
     ]
   },
   "host": {
     "name": "Claudio",
-    "firstName": "Host",
-    "lastName": "",
     "avatar": "/images/616394406_10239981964397809_6318302125901867114_n.jpg",
-    "description": "Benvenuti a Casa Charlie! Siamo felici di condividere questo angolo di paradiso con voi. Casa Charlie è situata a Costa Rei, uno dei tratti di costa più belli della Sardegna, a soli 300 metri dalla spiaggia. Siamo sempre disponibili per consigli su spiagge, ristoranti e gite in barca per scoprire questo meraviglioso territorio. Vi aspettiamo!",
-    "rating": 4.97,
-    "reviewCount": 86,
-    "isSuperhost": true,
-    "memberSince": "2019",
+    "rating": 4.92,
+    "reviewCount": 48,
     "responseRate": "100%",
-    "responseTime": "entro un'ora",
-    "languages": [
-      "Italiano",
-      "Inglese"
-    ]
+    "responseTime": {
+      "it": "Entro un'ora",
+      "en": "Within an hour"
+    },
+    "languages": ["Italiano", "Inglese"],
+    "verified": true,
+    "superhost": true
   },
   "reviews": [
     {
       "id": 1,
-      "name": "Sophie L.",
-      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80",
+      "author": "Marie",
+      "location": "Francia",
       "rating": 5,
       "date": "Agosto 2024",
-      "text": "Casa Charlie ha superato ogni aspettativa. La vista dal terrazzo al tramonto è qualcosa che non dimenticherò mai. Il mare a 300 metri e tutti i servizi a due passi: perfetto!",
-      "location": "Parigi, Francia"
+      "text": {
+        "it": "Appartamento bellissimo e molto curato. La terrazza è fantastica, abbiamo passato ore lì a goderci la vista. Pulizia impeccabile e Claudio molto disponibile.",
+        "en": "Beautiful and very well-kept apartment. The terrace is fantastic, we spent hours there enjoying the view. Impeccably clean and Claudio was very helpful."
+      }
     },
     {
       "id": 2,
-      "name": "Marco & Giulia T.",
-      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80",
+      "author": "Marco",
+      "location": "Milano",
       "rating": 5,
       "date": "Luglio 2024",
-      "text": "Abbiamo soggiornato con i nostri due bambini e Casa Charlie è stata perfetta. Il mare dolcemente degradante ideale per i piccoli, la casa pulitissima e il terrazzo con BBQ è stato il nostro punto di ritrovo ogni sera.",
-      "location": "Milano, Italia"
+      "text": {
+        "it": "Posizione ottima, a pochi minuti dalla spiaggia di Porto Taverna. Casa molto confortevole con tutto il necessario. Torneremo sicuramente!",
+        "en": "Excellent location, just minutes from Porto Taverna beach. Very comfortable home with everything you need. We will definitely be back!"
+      }
     },
     {
       "id": 3,
-      "name": "Isabella M.",
-      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80",
+      "author": "Sophie",
+      "location": "Germania",
       "rating": 5,
-      "date": "Giugno 2024",
-      "text": "Appartamento appena ristrutturato, arredato con gusto e in posizione strategica. Dalla terrazza si gode una vista mare spettacolare. Torneremo sicuramente!",
-      "location": "Roma, Italia"
+      "date": "Settembre 2024",
+      "text": {
+        "it": "Vacanza meravigliosa! La terrazza con vista sulle colline è il posto perfetto per fare colazione. Spiaggia a 10 minuti a piedi.",
+        "en": "Wonderful holiday! The terrace with hill views is the perfect spot for breakfast. Beach is 10 minutes walk away."
+      }
     },
     {
       "id": 4,
-      "name": "Henrik S.",
-      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80",
+      "author": "Luca",
+      "location": "Roma",
       "rating": 5,
-      "date": "Settembre 2024",
-      "text": "Costa Rei è magica e Casa Charlie le rende giustizia. La spiaggia di sabbia bianca e finissima a 300 metri, il terrazzo con BBQ, tutto impeccabile. Consigliatissimo!",
-      "location": "Stoccolma, Svezia"
+      "date": "Agosto 2024",
+      "text": {
+        "it": "Ottimo rapporto qualità-prezzo. La casa è ben arredata, pulita e comoda. Claudio risponde subito a qualsiasi esigenza. Consigliato!",
+        "en": "Excellent value for money. Well furnished, clean and comfortable. Claudio responds immediately to any need. Highly recommended!"
+      }
     },
     {
       "id": 5,
-      "name": "Claire & Antoine D.",
-      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80",
+      "author": "Ana",
+      "location": "Spagna",
       "rating": 5,
-      "date": "Agosto 2024",
-      "text": "Abbiamo festeggiato il nostro anniversario qui ed è stata la scelta migliore. La camera matrimoniale con vista mare, le cene sul terrazzo all'aperto, il silenzio rotto solo dal mare. Casa Charlie è un posto che si sogna a lungo dopo averlo lasciato.",
-      "location": "Lione, Francia"
+      "date": "Luglio 2024",
+      "text": {
+        "it": "Tutto perfetto! La terrazza coperta è un vero gioiello — ci siamo seduti lì ogni sera. Zona tranquilla e rilassante, vicina a spiagge stupende.",
+        "en": "Everything perfect! The covered terrace is a real gem — we sat there every evening. Peaceful and relaxing area, close to stunning beaches."
+      }
     },
     {
       "id": 6,
-      "name": "Tom & Sarah W.",
-      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=100&q=80",
-      "rating": 5,
-      "date": "Luglio 2024",
-      "text": "Con tre bambini avevamo bisogno di una soluzione comoda e confortevole. Casa Charlie ha risposto perfettamente: la spiaggia adatta ai bambini, la piazzetta con tutti i servizi, e il terrazzo per i pasti all'aperto. Una vacanza riuscita!",
-      "location": "Amsterdam, Paesi Bassi"
+      "author": "Thomas",
+      "location": "Svizzera",
+      "rating": 4,
+      "date": "Giugno 2024",
+      "text": {
+        "it": "Ottima sistemazione per una vacanza sarda autentica. L'isola di Tavolara si vede dall'area, uno spettacolo. Casa pulita e ben organizzata.",
+        "en": "Great accommodation for an authentic Sardinian holiday. The island of Tavolara is visible from the area, a spectacular sight. Clean and well-organised."
+      }
     }
   ],
   "explore": {
     "beaches": [
       {
-        "name": "Spiaggia di Rei Marina",
-        "distance": "300 metri a piedi",
-        "description": "La spiaggia di fronte a Casa Charlie: amplissima, sabbia bianca e finissima, mare cristallino e dolcemente degradante. Ideale per famiglie con bambini.",
-        "image": "/images/marina rei.jpg"
+        "name": "Spiaggia di Porto Taverna",
+        "distance": "2,1 km a piedi",
+        "description": "La spiaggia di fronte a Casa Laura: sabbia bianca finissima, acque cristalline e fondali bassi — perfetta per le famiglie con bambini.",
+        "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
       },
       {
-        "name": "Cala Pira & Cala Sinzias",
-        "distance": "Gita in gommone verso sud",
-        "description": "Calette meravigliose raggiungibili via mare con servizio noleggio gommoni disponibile in loco.",
-        "image": "/images/cala pira cala sinzias.jpeg"
+        "name": "Isola di Tavolara",
+        "distance": "4,4 km in barca",
+        "description": "L'iconica isola calcarea che domina il golfo di Olbia. Escursioni in barca disponibili dal porto locale, con acque turchesi mozzafiato.",
+        "image": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=80"
       },
       {
-        "name": "Isola di Serpentara & Capo Carbonara",
-        "distance": "Gita in gommone",
-        "description": "L'isola di Serpentara, Punta Molentis, Capo Carbonara e l'Isola dei Cavoli: un percorso marino da sogno.",
-        "image": "/images/punta molentis.jpg"
+        "name": "Spiaggia di San Teodoro",
+        "distance": "12 km in auto",
+        "description": "Una delle spiagge più famose della Sardegna: chilometri di sabbia bianca, servizi completi e acque color smeraldo.",
+        "image": "https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=80"
       }
     ],
     "experiences": [
       {
-        "name": "Noleggio Gommoni",
-        "description": "Splendide gite in mare per scoprire le calette e le isole verso Capo Carbonara e Capo Ferrato. Disponibile in loco.",
+        "name": "Gite in barca",
+        "description": "Escursioni verso Tavolara, Molara e le calette nascoste del golfo di Olbia.",
         "icon": "Anchor"
       },
       {
-        "name": "Tennis e Padel",
-        "description": "Campi da tennis e padel a soli 50 metri dalla casa. Su richiesta vengono fornite racchette e palline.",
-        "icon": "Sun"
-      },
-      {
-        "name": "Mercatino Estivo",
-        "description": "Due volte a settimana in estate: prodotti artigianali e alimentari tipici sardi in piazzetta Rei Marina.",
-        "icon": "ShoppingBag"
-      },
-      {
-        "name": "Passeggiata al centro",
-        "description": "Una passeggiata porta al centro di Costa Rei con ristoranti, noleggio bici e un piccolo parco giochi per bambini.",
+        "name": "Noleggio bici",
+        "description": "Esplora Porto Taverna e i dintorni su due ruote con il servizio in loco.",
         "icon": "TreePine"
+      },
+      {
+        "name": "Cucina sarda",
+        "description": "Ristoranti tipici con porceddu, culurgiones e vini locali a pochi minuti.",
+        "icon": "Wine"
+      },
+      {
+        "name": "Snorkeling",
+        "description": "Fondali ricchi di posidonia e vita marina nelle acque limpide del golfo.",
+        "icon": "Anchor"
       }
     ],
     "restaurants": [
       {
-        "name": "Ristorante / Pizzeria",
-        "description": "A due passi dalla casa, in piazzetta Rei Marina. Cucina di mare e pizze per tutti i gusti.",
-        "distance": "2 min a piedi"
+        "name": "Porto Taverna Beach Club",
+        "distance": "2 km",
+        "description": "Ristorante sul mare con pesce fresco e specialità sarde in atmosfera rilassata."
       },
       {
-        "name": "Bar e Gelateria",
-        "description": "Il bar della piazzetta: colazioni, aperitivi e gelati artigianali.",
-        "distance": "2 min a piedi"
+        "name": "La Terrazza di Tavolara",
+        "distance": "3 km",
+        "description": "Vista panoramica sull'isola di Tavolara, ottima cucina di pesce e atmosfera romantica."
       },
       {
-        "name": "Pescheria e Pasticceria",
-        "description": "Pesce freschissimo e dolci tipici sardi, tutto nella piazzetta di Rei Marina.",
-        "distance": "2 min a piedi"
+        "name": "Sa Mandra",
+        "distance": "5 km",
+        "description": "Ristorante agrituristico con prodotti locali, porceddu allo spiedo e dolci artigianali."
       }
     ]
   },
   "seo": {
-    "title": "Casa Charlie – Vista mare a Costa Rei, Sardegna | 300m dalla spiaggia",
-    "description": "Affitta Casa Charlie a Costa Rei: appartamento con spettacolare vista mare, terrazzo con BBQ, a soli 300 metri dalla spiaggia di sabbia bianca. Ideale per famiglie. IT111042C2000U1503",
-    "keywords": [
-      "affitto Costa Rei",
-      "casa vacanze Sardegna",
-      "Costa Rei vista mare",
-      "appartamento spiaggia Sardegna",
-      "Rei Marina affitto"
-    ],
-    "ogImage": "/images/converted-files/6785676a-7846-4c02-a73b-9fc76657c0bd_converted.jpg"
+    "title": "Casa Laura · Appartamento a Porto Taverna, Sardegna",
+    "description": "Appartamento con terrazza a Porto Taverna, Sardegna nord. 2 camere, aria condizionata, Wi-Fi, a 2,1 km dalla spiaggia. Vicino all'Isola di Tavolara.",
+    "keywords": ["casa vacanze Porto Taverna", "appartamento Sardegna", "affitto Porto Taverna", "vacanze Sardegna nord", "casa Laura Sardegna"],
+    "ogImage": "/images/4d5e5fc6-4ed4-4f5a-8219-32a7ccaf2789.jpeg"
   }
 }

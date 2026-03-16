@@ -4,8 +4,11 @@ import Image from 'next/image'
 import { ChevronDown, MapPin } from 'lucide-react'
 import BookingWidget from './BookingWidget'
 import listingData from '@/data/listingData.json'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function Hero() {
+  const { t } = useLanguage()
+
   const scrollDown = () => {
     window.scrollTo({ top: window.innerHeight, behavior: 'smooth' })
   }
@@ -16,7 +19,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         <Image
           src={listingData.images.hero}
-          alt="Casa Charlie – Luxury Villa in Sardinia"
+          alt="Casa Laura – Appartamento a Porto Taverna, Sardinia"
           fill
           priority
           className="object-cover object-center"
@@ -42,7 +45,7 @@ export default function Hero() {
 
         {/* Tagline */}
         <p className="text-white/85 text-lg sm:text-xl max-w-xl mx-auto mb-10 font-normal leading-relaxed tracking-wide animate-fade-up animate-delay-200">
-          {listingData.tagline}
+          {t(listingData.tagline)}
         </p>
 
         {/* Stats Row */}

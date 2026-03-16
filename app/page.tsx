@@ -7,17 +7,19 @@ import ReviewCards from '@/components/ReviewCards'
 import HostCard from '@/components/HostCard'
 import CTASection from '@/components/CTASection'
 import BookingWidget from '@/components/BookingWidget'
+import HomeEditorial from '@/components/HomeEditorial'
+import HomeAboutText from '@/components/HomeAboutText'
 import listingData from '@/data/listingData.json'
 
 const highlights = [
   { icon: BedDouble, label: `${listingData.rooms.bedrooms} Camere` },
   { icon: Bath, label: `${listingData.rooms.bathrooms} Bagno` },
   { icon: Users, label: `Fino a ${listingData.rooms.maxGuests} ospiti` },
-  { icon: Waves, label: '300m dalla spiaggia' },
-  { icon: Eye, label: 'Vista mare' },
-  { icon: Wifi, label: 'WiFi dedicato' },
+  { icon: Waves, label: '2,1 km dalla spiaggia' },
+  { icon: Eye, label: 'Vista colline' },
+  { icon: Wifi, label: 'WiFi gratuito' },
   { icon: Wind, label: 'Aria condizionata' },
-  { icon: Sun, label: 'Terrazzo con BBQ' },
+  { icon: Sun, label: 'Terrazza coperta' },
 ]
 
 export default function HomePage() {
@@ -31,19 +33,14 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Costa Rei, Sardegna</p>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Porto Taverna, Sardegna</p>
               <h2 className="font-serif text-2xl sm:text-display-md lg:text-display-lg text-ocean mb-6 text-balance">
-                La tua vacanza<br />all'insegna della tranquillità
+                La tua vacanza<br />all&apos;insegna della tranquillità
               </h2>
               <div className="divider" />
-              <p className="text-stone leading-relaxed mb-6">
-                {listingData.description.short}
-              </p>
-              <p className="text-stone leading-relaxed mb-10 text-sm">
-                Due camere, terrazzo con BBQ e vista mare spettacolare. A 300 metri la spiaggia di sabbia bianca di Rei Marina. La Sardegna come si deve vivere: lenta, bella, tutta per te.
-              </p>
+              <HomeEditorial />
               <Link href="/villa" className="btn-primary">
-                Scopri la villa
+                Scopri la casa
               </Link>
             </div>
 
@@ -51,7 +48,7 @@ export default function HomePage() {
               <div className="relative aspect-[3/4] overflow-hidden">
                 <Image
                   src={listingData.images.gallery[0].url}
-                  alt="Casa Charlie terrace"
+                  alt="Casa Laura terrazza"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -119,7 +116,7 @@ export default function HomePage() {
                 <div className="relative aspect-square overflow-hidden">
                   <Image
                     src={listingData.images.gallery[3].url}
-                    alt="Master bedroom"
+                    alt="Soggiorno"
                     fill
                     className="object-cover"
                     sizes="25vw"
@@ -128,7 +125,7 @@ export default function HomePage() {
                 <div className="relative aspect-square overflow-hidden mt-8">
                   <Image
                     src={listingData.images.gallery[2].url}
-                    alt="Pool"
+                    alt="Terrazza"
                     fill
                     className="object-cover"
                     sizes="25vw"
@@ -137,7 +134,7 @@ export default function HomePage() {
                 <div className="relative aspect-square overflow-hidden col-span-2">
                   <Image
                     src={listingData.images.gallery[4].url}
-                    alt="Living room"
+                    alt="Camera matrimoniale"
                     fill
                     className="object-cover"
                     sizes="50vw"
@@ -152,12 +149,7 @@ export default function HomePage() {
                 Pensata per vivere lentamente
               </h2>
               <div className="w-12 h-px bg-sunset mb-8" />
-              <p className="text-sand/70 leading-relaxed mb-6 text-sm">
-                {listingData.description.house}
-              </p>
-              <p className="text-sand/70 leading-relaxed mb-10 text-sm">
-                {listingData.description.neighborhood}
-              </p>
+              <HomeAboutText />
               <div className="flex flex-wrap gap-4">
                 <Link href="/villa" className="inline-flex items-center justify-center px-6 py-3 bg-white text-ocean text-xs font-medium tracking-widest uppercase hover:bg-sand transition-colors duration-200">
                   Scopri la casa
@@ -180,7 +172,7 @@ export default function HomePage() {
               <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">Tutto quello che ti serve</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed mb-8">
-                Casa Charlie è dotata di tutto il necessario per una vacanza perfetta: WiFi dedicato, aria condizionata, cucina completamente attrezzata, BBQ sul terrazzo, lenzuola e asciugamani inclusi.
+                Casa Laura è dotata di tutto il necessario per una vacanza perfetta: WiFi gratuito, aria condizionata, cucina completamente attrezzata, terrazza coperta, lenzuola e asciugamani inclusi.
               </p>
               <Link href="/amenities" className="btn-primary">
                 Tutti i servizi
@@ -246,7 +238,7 @@ export default function HomePage() {
               <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">Chi siamo</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed">
-                Benvenuti a Casa Charlie! Siamo sempre disponibili per consigli su spiagge, ristoranti, gite in barca e tutto ciò che rende speciale una vacanza a Costa Rei. La nostra priorità è che vi sentiate a casa.
+                Benvenuti a Casa Laura! Siamo sempre disponibili per consigli su spiagge, ristoranti, gite in barca e tutto ciò che rende speciale una vacanza a Porto Taverna. La nostra priorità è che vi sentiate a casa.
               </p>
             </div>
             <HostCard />

@@ -25,7 +25,7 @@ const footerLinks = [
     links: [
       { label: 'Verifica disponibilità', href: '/availability' },
       { label: 'Prenota diretto', href: '/book' },
-      { label: 'Prenota su Airbnb', href: 'https://www.airbnb.it/rooms/1618165671865799111', external: true },
+      { label: 'Prenota su Airbnb', href: 'https://www.airbnb.it/', external: true },
       { label: 'Contatti', href: '/contact' },
     ],
   },
@@ -40,21 +40,21 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-2">
             <Link href="/" className="font-serif text-2xl text-sand block mb-4">
-              Casa Charlie
+              Casa Laura
             </Link>
             <p className="text-sand/70 text-sm leading-relaxed max-w-xs mb-8">
-              Vista mare spettacolare a Costa Rei, Sardegna. A 300 metri dalla spiaggia di sabbia bianca, terrazzo con BBQ e la bellezza lenta della vita isolana.
+              Appartamento con terrazza a Porto Taverna, Sardegna nord. A 2,1 km dalla spiaggia, vista sulle colline sarde e l&apos;isola di Tavolara.
             </p>
 
             <div className="space-y-2 text-sm text-sand/70">
               <div className="flex items-center gap-3">
                 <MapPin size={14} className="text-sunset flex-shrink-0" />
-                <span>Costa Rei, Sardegna, Italia</span>
+                <span>Porto Taverna, Sardegna, Italia</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail size={14} className="text-sunset flex-shrink-0" />
-                <a href="mailto:hello@casacharlie.it" className="hover:text-sand transition-colors">
-                  hello@casacharlie.it
+                <a href="mailto:hello@casalaura.it" className="hover:text-sand transition-colors">
+                  hello@casalaura.it
                 </a>
               </div>
               <div className="flex items-center gap-3">
@@ -125,13 +125,13 @@ export default function Footer() {
       <div className="border-t border-sand/10">
         <div className="container-luxury py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-sand/40">
-            © {new Date().getFullYear()} Casa Charlie. Tutti i diritti riservati.
+            © {new Date().getFullYear()} Casa Laura. Tutti i diritti riservati.
           </p>
           <div className="flex items-center gap-6 text-xs text-sand/40">
             <Link href="/contact" className="hover:text-sand/70 transition-colors">Privacy Policy</Link>
             <Link href="/contact" className="hover:text-sand/70 transition-colors">Termini di utilizzo</Link>
             <a
-              href="https://www.airbnb.it/rooms/1618165671865799111"
+              href="https://www.airbnb.it/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-sand/70 transition-colors"

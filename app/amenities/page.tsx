@@ -6,7 +6,7 @@ import listingData from '@/data/listingData.json'
 
 export const metadata: Metadata = {
   title: 'Servizi',
-  description: 'Tutti i servizi inclusi a Casa Charlie — WiFi dedicato, macchina del caffè, aria condizionata, BBQ sul terrazzo e molto altro.',
+  description: 'Tutti i servizi inclusi a Casa Laura — WiFi gratuito, macchina del caffè, aria condizionata, terrazza coperta e molto altro.',
 }
 
 export default function AmenitiesPage() {
@@ -18,7 +18,7 @@ export default function AmenitiesPage() {
           <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
           <h1 className="font-serif text-2xl sm:text-display-lg text-ocean mb-4">Servizi</h1>
           <p className="text-stone max-w-xl text-sm leading-relaxed">
-            Casa Charlie è completamente attrezzata per un soggiorno confortevole e senza pensieri. Dal terrazzo con BBQ alla macchina del caffè, ogni dettaglio è stato curato.
+            Casa Laura è completamente attrezzata per un soggiorno confortevole e senza pensieri. Dalla terrazza coperta alla macchina del caffè, ogni dettaglio è stato curato.
           </p>
         </div>
       </section>

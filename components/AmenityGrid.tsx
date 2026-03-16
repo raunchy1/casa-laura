@@ -1,6 +1,7 @@
 import {
   Wifi, Wind, Waves, Eye, Sun, UtensilsCrossed, Car, Coffee,
   Flame, ChefHat, Tv, BedDouble, Shirt, Lock, Zap, Leaf,
+  Layers, Refrigerator, Building2, Bike, Mountain, TreePine,
   CheckCircle2
 } from 'lucide-react'
 import clsx from 'clsx'
@@ -8,6 +9,7 @@ import clsx from 'clsx'
 const iconMap: Record<string, React.ElementType> = {
   Wifi, Wind, Waves, Eye, Sun, UtensilsCrossed, Car, Coffee,
   Flame, ChefHat, Tv, BedDouble, Shirt, Lock, Zap, Leaf,
+  Layers, Refrigerator, Building2, Bike, Mountain, TreePine,
   WashingMachine: CheckCircle2,
 }
 

@@ -5,7 +5,7 @@ import CTASection from '@/components/CTASection'
 
 export const metadata: Metadata = {
   title: 'Esplora la Sardegna',
-  description: 'Scopri le spiagge più belle della Sardegna, esperienze locali, ristoranti e luoghi nascosti vicino a Casa Charlie a Costa Rei.',
+  description: 'Scopri le spiagge più belle della Sardegna, esperienze locali, ristoranti e luoghi nascosti vicino a Casa Laura a Porto Taverna.',
 }
 
 export default function ExplorePage() {
@@ -15,8 +15,8 @@ export default function ExplorePage() {
       <section className="relative h-[50vh] min-h-[360px] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/ivan-ragozin-G5MRCi0qRog-unsplash.jpg"
-            alt="Sardinia coastline"
+            src={`https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85`}
+            alt="Porto Taverna coastline"
             fill
             priority
             className="object-cover object-center"
@@ -28,7 +28,7 @@ export default function ExplorePage() {
           <p className="text-xs font-medium tracking-widest uppercase text-white/70 mb-3">La tua destinazione</p>
           <h1 className="font-serif text-2xl sm:text-display-lg lg:text-display-xl text-white">Esplora la Sardegna</h1>
           <p className="text-white/80 text-lg mt-2 max-w-lg">
-            Costa Rei e dintorni — spiagge, gommoni, mare cristallino e natura selvaggia.
+            Porto Taverna e dintorni — spiagge, gite in barca, mare cristallino e natura selvaggia.
           </p>
         </div>
       </section>
@@ -38,7 +38,7 @@ export default function ExplorePage() {
         <div className="container-luxury">
           <div className="max-w-3xl">
             <p className="text-stone leading-relaxed text-base">
-              La Sardegna non è solo una destinazione — è uno stato d&apos;animo. Costa Rei offre alcune delle coste più spettacolari d&apos;Europa, una cultura locale autentica, cucina genuina e un ritmo di vita davvero rigenerante. Casa Charlie è al centro di tutto: spiagge di sabbia bianca, calette nascoste, gite in barca e una natura incontaminata — tutto a portata di mano.
+              La Sardegna non è solo una destinazione — è uno stato d&apos;animo. Porto Taverna offre alcune delle coste più spettacolari d&apos;Europa, una cultura locale autentica, cucina genuina e un ritmo di vita davvero rigenerante. Casa Laura è al centro di tutto: spiagge di sabbia bianca, l&apos;isola di Tavolara, gite in barca e una natura incontaminata — tutto a portata di mano.
             </p>
           </div>
         </div>
@@ -58,7 +58,7 @@ export default function ExplorePage() {
             {[
               {
                 title: 'Come arrivare',
-                text: 'Aeroporto di Cagliari-Elmas (CAG), circa 60 minuti dalla casa. Noleggio auto consigliato per massima libertà.',
+                text: 'Aeroporto di Olbia Costa Smeralda (OLB), circa 14 km dalla casa. Noleggio auto consigliato per massima libertà.',
               },
               {
                 title: 'Periodo migliore',
@@ -86,7 +86,7 @@ export default function ExplorePage() {
       <CTASection
         image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85"
         title="La tua avventura sarda inizia qui"
-        subtitle="Prenota Casa Charlie e fai di Costa Rei la tua base."
+        subtitle="Prenota Casa Laura e fai di Porto Taverna la tua base."
       />
     </>
   )

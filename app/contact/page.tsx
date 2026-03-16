@@ -4,8 +4,10 @@ import { useState } from 'react'
 import Image from 'next/image'
 import { Mail, Phone, MapPin, Clock, Check } from 'lucide-react'
 import listingData from '@/data/listingData.json'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function ContactPage() {
+  const { t } = useLanguage()
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
   const [submitted, setSubmitted] = useState(false)
   const [errors, setErrors] = useState<Record<string, string>>({})
@@ -33,7 +35,7 @@ export default function ContactPage() {
           <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Scrivici</p>
           <h1 className="font-serif text-2xl sm:text-display-lg text-ocean mb-4">Contatti</h1>
           <p className="text-stone max-w-lg text-sm leading-relaxed">
-            Hai domande su Casa Charlie o vuoi organizzare una prenotazione? Siamo felici di sentirti.
+            Hai domande su Casa Laura o vuoi organizzare una prenotazione? Siamo felici di sentirti.
           </p>
         </div>
       </section>
@@ -51,8 +53,8 @@ export default function ContactPage() {
                       <Mail size={16} className="text-sunset mt-0.5 flex-shrink-0" />
                       <div>
                         <p className="text-xs text-stone mb-0.5">Email</p>
-                        <a href="mailto:hello@casacharlie.it" className="text-sm text-ocean hover:text-sunset transition-colors">
-                          hello@casacharlie.it
+                        <a href="mailto:hello@casalaura.it" className="text-sm text-ocean hover:text-sunset transition-colors">
+                          hello@casalaura.it
                         </a>
                       </div>
                     </div>
@@ -76,7 +78,7 @@ export default function ContactPage() {
                       <Clock size={16} className="text-sunset mt-0.5 flex-shrink-0" />
                       <div>
                         <p className="text-xs text-stone mb-0.5">Tempo di risposta</p>
-                        <p className="text-sm text-ocean">{listingData.host.responseTime}</p>
+                        <p className="text-sm text-ocean">{t(listingData.host.responseTime)}</p>
                       </div>
                     </div>
                   </div>
@@ -128,7 +130,7 @@ export default function ContactPage() {
                   </div>
                   <h3 className="font-serif text-2xl text-ocean mb-3">Messaggio inviato!</h3>
                   <p className="text-stone text-sm">
-                    Grazie, {form.name.split(' ')[0]}. Ti risponderemo {listingData.host.responseTime}.
+                    Grazie, {form.name.split(' ')[0]}. Ti risponderemo {t(listingData.host.responseTime)}.
                   </p>
                 </div>
               ) : (
@@ -193,7 +195,7 @@ export default function ContactPage() {
                   </button>
 
                   <p className="text-xs text-stone text-center">
-                    Di solito rispondiamo {listingData.host.responseTime}. Per urgenze, chiama o scrivi su WhatsApp.
+                    Di solito rispondiamo {t(listingData.host.responseTime)}. Per urgenze, chiama o scrivi su WhatsApp.
                   </p>
                 </form>
               )}

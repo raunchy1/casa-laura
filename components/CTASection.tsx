@@ -67,10 +67,10 @@ export default function CTASection({
         <div className="flex flex-col sm:flex-row items-center justify-center gap-8 mt-16 text-white/50 text-xs tracking-widest uppercase">
           <div className="flex items-center gap-2">
             <span className="text-sunset">★★★★★</span>
-            <span>4.97 rating</span>
+            <span>4.92 rating</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
-          <span>86 recensioni</span>
+          <span>48 recensioni</span>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
           <span>Superhost</span>
           <div className="hidden sm:block w-px h-4 bg-white/20" />

@@ -1,14 +1,16 @@
-import Image from 'next/image'
+'use client'
+
 import { Star } from 'lucide-react'
 import clsx from 'clsx'
+import { useLanguage } from '@/contexts/LanguageContext'
+import type { BilingualText } from '@/contexts/LanguageContext'
 
 interface Review {
   id: number
-  name: string
-  avatar: string
+  author: string
   rating: number
   date: string
-  text: string
+  text: BilingualText
   location: string
 }
 
@@ -35,6 +37,7 @@ function StarRating({ rating }: { rating: number }) {
 }
 
 export default function ReviewCards({ reviews, limit = 6, variant = 'grid' }: ReviewCardsProps) {
+  const { t } = useLanguage()
   const displayed = reviews.slice(0, limit)
 
   return (
@@ -54,17 +57,11 @@ export default function ReviewCards({ reviews, limit = 6, variant = 'grid' }: Re
         >
           {/* Header */}
           <div className="flex items-center gap-4 mb-4">
-            <div className="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 bg-sand-dark">
-              <Image
-                src={review.avatar}
-                alt={review.name}
-                width={40}
-                height={40}
-                className="w-full h-full object-cover"
-              />
+            <div className="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 bg-sand-dark flex items-center justify-center">
+              <span className="font-serif text-ocean text-sm">{review.author.charAt(0)}</span>
             </div>
             <div>
-              <p className="text-sm font-medium text-ocean">{review.name}</p>
+              <p className="text-sm font-medium text-ocean">{review.author}</p>
               <p className="text-xs text-stone">{review.location}</p>
             </div>
           </div>
@@ -77,7 +74,7 @@ export default function ReviewCards({ reviews, limit = 6, variant = 'grid' }: Re
 
           {/* Text */}
           <p className="text-sm text-stone leading-relaxed flex-1 line-clamp-4">
-            &ldquo;{review.text}&rdquo;
+            &ldquo;{t(review.text)}&rdquo;
           </p>
         </div>
       ))}

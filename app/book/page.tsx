@@ -111,7 +111,7 @@ function BookContent() {
       <div className="bg-white border-b border-sand-dark">
         <div className="container-luxury py-10">
           <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Prenotazione</p>
-          <h1 className="font-serif text-display-md text-ocean">Prenota Casa Charlie</h1>
+          <h1 className="font-serif text-display-md text-ocean">Prenota Casa Laura</h1>
         </div>
       </div>
 
@@ -289,7 +289,7 @@ function BookContent() {
               <div className="relative aspect-[4/3] overflow-hidden mb-6">
                 <Image
                   src={listingData.images.gallery[0].url}
-                  alt="Casa Charlie"
+                  alt="Casa Laura"
                   fill
                   className="object-cover"
                   sizes="400px"

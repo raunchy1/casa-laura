@@ -27,6 +27,7 @@ const categoryLabels: Record<string, string> = {
   bagno: 'Bagno',
   vista: 'Vista',
   ingresso: 'Ingresso',
+  esterno: 'Esterno',
 }
 
 export default function Gallery({ images, variant = 'grid' }: GalleryProps) {

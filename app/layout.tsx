@@ -1,13 +1,12 @@
 import type { Metadata } from 'next'
 import './globals.css'
-import Navbar from '@/components/Navbar'
-import Footer from '@/components/Footer'
+import LayoutWrapper from '@/components/LayoutWrapper'
 import listingData from '@/data/listingData.json'
 
 export const metadata: Metadata = {
   title: {
     default: listingData.seo.title,
-    template: `%s | Casa Charlie`,
+    template: `%s | Casa Laura`,
   },
   description: listingData.seo.description,
   keywords: listingData.seo.keywords,
@@ -17,7 +16,7 @@ export const metadata: Metadata = {
     images: [{ url: listingData.seo.ogImage, width: 1200, height: 630 }],
     type: 'website',
     locale: 'it_IT',
-    siteName: 'Casa Charlie',
+    siteName: 'Casa Laura',
   },
   twitter: {
     card: 'summary_large_image',
@@ -47,9 +46,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-sand antialiased">
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+        <LayoutWrapper>{children}</LayoutWrapper>
       </body>
     </html>
   )

@@ -1,10 +1,14 @@
+'use client'
+
 import Image from 'next/image'
 import { Star, Shield, MessageCircle, Clock } from 'lucide-react'
 import Link from 'next/link'
 import listingData from '@/data/listingData.json'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function HostCard() {
   const { host } = listingData
+  const { t } = useLanguage()
 
   return (
     <div className="bg-white border border-sand-dark p-8">
@@ -20,7 +24,7 @@ export default function HostCard() {
               className="w-full h-full object-cover"
             />
           </div>
-          {host.isSuperhost && (
+          {host.superhost && (
             <div className="absolute -bottom-1 -right-1 w-6 h-6 bg-sunset rounded-full flex items-center justify-center">
               <Star size={10} className="text-white fill-white" />
             </div>
@@ -31,13 +35,13 @@ export default function HostCard() {
         <div className="flex-1">
           <div className="flex flex-wrap items-center gap-3 mb-1">
             <h3 className="font-serif text-xl text-ocean">{host.name}</h3>
-            {host.isSuperhost && (
+            {host.superhost && (
               <span className="text-xs font-medium tracking-widest uppercase bg-sunset/10 text-sunset px-2 py-0.5">
                 Superhost
               </span>
             )}
           </div>
-          <p className="text-sm text-stone mb-4">Host dal {host.memberSince} · {host.reviewCount} recensioni</p>
+          <p className="text-sm text-stone mb-4">{host.reviewCount} recensioni</p>
 
           {/* Stats */}
           <div className="grid grid-cols-3 gap-4 mb-6 py-4 border-y border-sand-dark">
@@ -53,15 +57,10 @@ export default function HostCard() {
               <p className="text-xs text-stone mt-0.5">Tasso di risposta</p>
             </div>
             <div className="text-center">
-              <p className="text-sm font-medium text-ocean">{host.responseTime}</p>
+              <p className="text-sm font-medium text-ocean">{t(host.responseTime)}</p>
               <p className="text-xs text-stone mt-0.5">Tempo di risposta</p>
             </div>
           </div>
-
-          {/* Description */}
-          <p className="text-sm text-stone leading-relaxed mb-6">
-            {host.description}
-          </p>
 
           {/* Languages */}
           <p className="text-xs text-stone mb-4">
@@ -81,7 +80,7 @@ export default function HostCard() {
             </div>
             <div className="flex items-center gap-2 text-xs text-stone">
               <Clock size={14} className="text-ocean" />
-              <span>Risponde {host.responseTime}</span>
+              <span>Risponde {t(host.responseTime)}</span>
             </div>
           </div>
 

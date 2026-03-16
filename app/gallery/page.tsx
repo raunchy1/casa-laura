@@ -5,7 +5,7 @@ import listingData from '@/data/listingData.json'
 
 export const metadata: Metadata = {
   title: 'Galleria',
-  description: 'Esplora le foto di Casa Charlie — terrazzo, camere, BBQ e vista mare panoramica sulla Sardegna.',
+  description: 'Esplora le foto di Casa Laura — terrazza coperta, camere, soggiorno e vista sulle colline sarde a Porto Taverna.',
 }
 
 export default function GalleryPage() {
@@ -17,7 +17,7 @@ export default function GalleryPage() {
           <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Fotografie</p>
           <h1 className="font-serif text-display-lg text-ocean mb-4">Galleria</h1>
           <p className="text-stone max-w-lg text-sm leading-relaxed">
-            Ogni angolo di Casa Charlie è curato nei dettagli. Sfoglia la galleria per scoprire il terrazzo, le camere e le viste che ti aspettano.
+            Ogni angolo di Casa Laura è curato nei dettagli. Sfoglia la galleria per scoprire la terrazza coperta, le camere e le viste sulle colline che ti aspettano.
           </p>
         </div>
       </section>
@@ -31,7 +31,7 @@ export default function GalleryPage() {
 
       <CTASection
         title="Vuoi vederla di persona?"
-        subtitle="Prenota il tuo soggiorno e vivi Casa Charlie in prima persona."
+        subtitle="Prenota il tuo soggiorno e vivi Casa Laura in prima persona."
       />
     </>
   )
