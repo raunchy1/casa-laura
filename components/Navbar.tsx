@@ -5,24 +5,30 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 import clsx from 'clsx'
-import { useLanguage } from '@/contexts/LanguageContext'
+import { useLanguage, type Lang } from '@/contexts/LanguageContext'
 
 const navLinks = [
-  { label: 'La Casa', href: '/villa' },
-  { label: 'Galleria', href: '/gallery' },
-  { label: 'Servizi', href: '/amenities' },
-  { label: 'Esplora', href: '/explore' },
-  { label: 'Recensioni', href: '/#reviews' },
-  { label: 'Prenota', href: '/book' },
-  { label: 'Contatti', href: '/contact' },
+  { label: { it: 'La Casa', en: 'The Villa', ro: 'Casa' }, href: '/villa' },
+  { label: { it: 'Galleria', en: 'Gallery', ro: 'Galerie' }, href: '/gallery' },
+  { label: { it: 'Servizi', en: 'Amenities', ro: 'Facilități' }, href: '/amenities' },
+  { label: { it: 'Esplora', en: 'Explore', ro: 'Explorează' }, href: '/explore' },
+  { label: { it: 'Recensioni', en: 'Reviews', ro: 'Recenzii' }, href: '/#reviews' },
+  { label: { it: 'Prenota', en: 'Book', ro: 'Rezervă' }, href: '/book' },
+  { label: { it: 'Contatti', en: 'Contact', ro: 'Contact' }, href: '/contact' },
 ]
+
+const bookLabel = { it: 'Prenota ora', en: 'Book now', ro: 'Rezervă acum' }
+const bookMobileLabel = { it: 'Prenota il tuo soggiorno', en: 'Book your stay', ro: 'Rezervă sejurul' }
+
+const nextLangLabel: Record<Lang, string> = { it: 'EN', en: 'RO', ro: 'IT' }
+const nextLang: Record<Lang, Lang> = { it: 'en', en: 'ro', ro: 'it' }
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileOpen, setIsMobileOpen] = useState(false)
   const pathname = usePathname()
   const isHome = pathname === '/'
-  const { lang, setLang } = useLanguage()
+  const { lang, setLang, t } = useLanguage()
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 60)
@@ -82,15 +88,15 @@ export default function Navbar() {
                       : 'opacity-70 hover:opacity-100'
                   )}
                 >
-                  {link.label}
+                  {t(link.label)}
                 </Link>
               ))}
             </div>
 
-            {/* CTA + Mobile Toggle */}
+            {/* CTA + Lang Toggle + Mobile Toggle */}
             <div className="flex items-center gap-4">
               <button
-                onClick={() => setLang(lang === 'it' ? 'en' : 'it')}
+                onClick={() => setLang(nextLang[lang])}
                 className={clsx(
                   'text-xs font-medium tracking-widest uppercase transition-colors duration-200 px-2 py-1 border',
                   isHome && !isScrolled
@@ -98,7 +104,7 @@ export default function Navbar() {
                     : 'border-sand-dark text-stone hover:border-ocean hover:text-ocean'
                 )}
               >
-                {lang === 'it' ? 'EN' : 'IT'}
+                {nextLangLabel[lang]}
               </button>
 
               <Link
@@ -110,7 +116,7 @@ export default function Navbar() {
                     : 'bg-ocean text-sand hover:bg-ocean-light'
                 )}
               >
-                Prenota ora
+                {t(bookLabel)}
               </Link>
 
               <button
@@ -155,7 +161,7 @@ export default function Navbar() {
               )}
               style={{ animationDelay: `${i * 60}ms`, animationFillMode: 'forwards' }}
             >
-              {link.label}
+              {t(link.label)}
             </Link>
           ))}
 
@@ -164,7 +170,7 @@ export default function Navbar() {
               href="/book"
               className="btn-primary w-full text-center"
             >
-              Prenota il tuo soggiorno
+              {t(bookMobileLabel)}
             </Link>
           </div>
         </div>

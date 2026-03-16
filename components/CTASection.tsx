@@ -1,5 +1,8 @@
+'use client'
+
 import Image from 'next/image'
 import Link from 'next/link'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 interface CTASectionProps {
   image?: string
@@ -13,13 +16,17 @@ interface CTASectionProps {
 
 export default function CTASection({
   image = 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85',
-  title = 'Prenota la tua fuga in Sardegna',
-  subtitle = 'Disponibilità limitata. Riserva le tue date prima che sia tardi.',
-  primaryLabel = 'Verifica disponibilità',
   primaryHref = '/availability',
-  secondaryLabel = 'Prenota su Airbnb',
   secondaryHref = 'https://www.airbnb.it/rooms/1618165671865799111',
+  ...props
 }: CTASectionProps) {
+  const { t } = useLanguage()
+
+  const title = props.title ?? t({ it: 'Prenota la tua fuga in Sardegna', en: 'Book your Sardinian escape', ro: 'Rezervă-ți evadarea sardiniană' })
+  const subtitle = props.subtitle ?? t({ it: 'Disponibilità limitata. Riserva le tue date prima che sia tardi.', en: 'Limited availability. Reserve your dates before it\'s too late.', ro: 'Disponibilitate limitată. Rezervă datele înainte să fie prea târziu.' })
+  const primaryLabel = props.primaryLabel ?? t({ it: 'Verifica disponibilità', en: 'Check availability', ro: 'Verifică disponibilitatea' })
+  const secondaryLabel = props.secondaryLabel ?? t({ it: 'Prenota su Airbnb', en: 'Book on Airbnb', ro: 'Rezervă pe Airbnb' })
+
   return (
     <section className="relative py-32 lg:py-48 overflow-hidden">
       {/* Background */}
@@ -70,11 +77,11 @@ export default function CTASection({
             <span>4.92 rating</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
-          <span>48 recensioni</span>
+          <span>48 {t({ it: 'recensioni', en: 'reviews', ro: 'recenzii' })}</span>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
           <span>Superhost</span>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
-          <span>Minimo 3 notti</span>
+          <span>{t({ it: 'Minimo 3 notti', en: 'Minimum 3 nights', ro: 'Minim 3 nopți' })}</span>
         </div>
       </div>
     </section>

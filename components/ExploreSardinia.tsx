@@ -1,17 +1,17 @@
+'use client'
+
 import Image from 'next/image'
 import Link from 'next/link'
 import { MapPin, Anchor, Wine, ShoppingBag, TreePine } from 'lucide-react'
 import listingData from '@/data/listingData.json'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 const iconMap: Record<string, React.ElementType> = {
-  Anchor,
-  Wine,
-  ShoppingBag,
-  TreePine,
-  MapPin,
+  Anchor, Wine, ShoppingBag, TreePine, MapPin,
 }
 
 export default function ExploreSardinia() {
+  const { t } = useLanguage()
   const { beaches, experiences, restaurants } = listingData.explore
 
   return (
@@ -20,11 +20,11 @@ export default function ExploreSardinia() {
       <div>
         <div className="flex items-center justify-between mb-8">
           <div>
-            <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Porto Taverna e dintorni</p>
-            <h3 className="font-serif text-display-sm text-ocean">Le spiagge più belle</h3>
+            <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Porto Taverna {t({ it: 'e dintorni', en: 'and surroundings', ro: 'și împrejurimi' })}</p>
+            <h3 className="font-serif text-display-sm text-ocean">{t({ it: 'Le spiagge più belle', en: 'The most beautiful beaches', ro: 'Cele mai frumoase plaje' })}</h3>
           </div>
           <Link href="/explore#beaches" className="hidden sm:block btn-ghost text-xs">
-            Vedi tutte →
+            {t({ it: 'Vedi tutte →', en: 'View all →', ro: 'Vezi toate →' })}
           </Link>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -44,7 +44,7 @@ export default function ExploreSardinia() {
                 <h4 className="font-serif text-lg text-ocean">{beach.name}</h4>
                 <span className="text-xs text-stone bg-sand-dark px-2 py-1 flex-shrink-0 ml-2">{beach.distance}</span>
               </div>
-              <p className="text-sm text-stone leading-relaxed">{beach.description}</p>
+              <p className="text-sm text-stone leading-relaxed">{t(beach.description)}</p>
             </div>
           ))}
         </div>
@@ -53,22 +53,20 @@ export default function ExploreSardinia() {
       {/* Experiences */}
       <div>
         <div className="mb-8">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Scopri</p>
-          <h3 className="font-serif text-display-sm text-ocean">Esperienze locali</h3>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">{t({ it: 'Scopri', en: 'Discover', ro: 'Descoperă' })}</p>
+          <h3 className="font-serif text-display-sm text-ocean">{t({ it: 'Esperienze locali', en: 'Local experiences', ro: 'Experiențe locale' })}</h3>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {experiences.map((exp) => {
+          {experiences.map((exp, i) => {
             const Icon = iconMap[exp.icon] || MapPin
             return (
-              <div
-                key={exp.name}
-                className="bg-white border border-sand-dark p-6 group hover:border-ocean hover:shadow-luxury transition-all duration-300"
-              >
+              <div key={i}
+                className="bg-white border border-sand-dark p-6 group hover:border-ocean hover:shadow-luxury transition-all duration-300">
                 <div className="w-12 h-12 bg-sand flex items-center justify-center mb-4 group-hover:bg-ocean transition-colors duration-300">
                   <Icon size={20} className="text-ocean group-hover:text-sand transition-colors duration-300" />
                 </div>
-                <h4 className="font-medium text-ocean text-sm mb-2">{exp.name}</h4>
-                <p className="text-xs text-stone leading-relaxed">{exp.description}</p>
+                <h4 className="font-medium text-ocean text-sm mb-2">{t(exp.name)}</h4>
+                <p className="text-xs text-stone leading-relaxed">{t(exp.description)}</p>
               </div>
             )
           })}
@@ -78,15 +76,13 @@ export default function ExploreSardinia() {
       {/* Restaurants */}
       <div>
         <div className="mb-8">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">Mangia & Bevi</p>
-          <h3 className="font-serif text-display-sm text-ocean">Ristoranti consigliati</h3>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-2">{t({ it: 'Mangia & Bevi', en: 'Food & Drink', ro: 'Mâncare & Băutură' })}</p>
+          <h3 className="font-serif text-display-sm text-ocean">{t({ it: 'Ristoranti consigliati', en: 'Recommended restaurants', ro: 'Restaurante recomandate' })}</h3>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {restaurants.map((restaurant, i) => (
-            <div
-              key={restaurant.name}
-              className="flex gap-4 p-5 bg-white border border-sand-dark hover:shadow-luxury transition-all duration-300"
-            >
+            <div key={restaurant.name}
+              className="flex gap-4 p-5 bg-white border border-sand-dark hover:shadow-luxury transition-all duration-300">
               <div className="w-8 h-8 bg-sand flex items-center justify-center flex-shrink-0 mt-0.5">
                 <span className="font-serif text-sm text-stone">{String(i + 1).padStart(2, '0')}</span>
               </div>
@@ -95,7 +91,7 @@ export default function ExploreSardinia() {
                   <h4 className="font-medium text-ocean text-sm">{restaurant.name}</h4>
                   <span className="text-xs text-stone flex-shrink-0">{restaurant.distance}</span>
                 </div>
-                <p className="text-xs text-stone leading-relaxed">{restaurant.description}</p>
+                <p className="text-xs text-stone leading-relaxed">{t(restaurant.description)}</p>
               </div>
             </div>
           ))}

@@ -1,4 +1,5 @@
-import type { Metadata } from 'next'
+'use client'
+
 import Image from 'next/image'
 import Link from 'next/link'
 import { BedDouble, Bath, Users, MapPin } from 'lucide-react'
@@ -9,13 +10,18 @@ import VillaDescription from '@/components/VillaDescription'
 import VillaNeighborhood from '@/components/VillaNeighborhood'
 import VillaSubtitle from '@/components/VillaSubtitle'
 import listingData from '@/data/listingData.json'
-
-export const metadata: Metadata = {
-  title: 'La Casa',
-  description: `${listingData.rooms.bedrooms} camere, ${listingData.rooms.bathrooms} bagno, terrazza coperta con vista sulle colline. Scopri ogni dettaglio di Casa Laura a Porto Taverna.`,
-}
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function VillaPage() {
+  const { t } = useLanguage()
+
+  const stats = [
+    { icon: BedDouble, value: listingData.rooms.bedrooms, label: t({ it: 'Camere', en: 'Bedrooms', ro: 'Dormitoare' }) },
+    { icon: Bath, value: listingData.rooms.bathrooms, label: t({ it: 'Bagno', en: 'Bathroom', ro: 'Baie' }) },
+    { icon: Users, value: listingData.rooms.maxGuests, label: t({ it: 'Ospiti max', en: 'Max guests', ro: 'Oaspeți max' }) },
+    { icon: MapPin, value: '2,1 km', label: t({ it: 'Dalla spiaggia', en: 'To the beach', ro: 'De la plajă' }) },
+  ]
+
   return (
     <>
       {/* Hero */}
@@ -45,12 +51,7 @@ export default function VillaPage() {
       <section className="bg-white border-b border-sand-dark">
         <div className="container-luxury">
           <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-sand-dark">
-            {[
-              { icon: BedDouble, value: listingData.rooms.bedrooms, label: 'Camere' },
-              { icon: Bath, value: listingData.rooms.bathrooms, label: 'Bagno' },
-              { icon: Users, value: listingData.rooms.maxGuests, label: 'Ospiti max' },
-              { icon: MapPin, value: '2,1 km', label: 'Dalla spiaggia' },
-            ].map(({ icon: Icon, value, label }) => (
+            {stats.map(({ icon: Icon, value, label }) => (
               <div key={label} className="flex items-center gap-3 py-4 px-4 sm:py-6 sm:px-8">
                 <Icon size={20} className="text-sunset flex-shrink-0" />
                 <div>
@@ -71,7 +72,7 @@ export default function VillaPage() {
             <div className="lg:col-span-2 space-y-12">
               {/* About */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">La Casa</p>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'La Casa', en: 'The Villa', ro: 'Casa' })}</p>
                 <h2 className="font-serif text-display-sm text-ocean mb-6">Casa Laura</h2>
                 <div className="divider" />
                 <VillaDescription />
@@ -79,8 +80,8 @@ export default function VillaPage() {
 
               {/* Bedrooms */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Sistemazione notte</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Camere</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Sistemazione notte', en: 'Sleeping arrangements', ro: 'Aranjament pentru noapte' })}</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">{t({ it: 'Camere', en: 'Bedrooms', ro: 'Dormitoare' })}</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   {listingData.rooms.bedroomDetails.map((room) => (
                     <div key={room.name} className="border border-sand-dark p-5">
@@ -88,7 +89,7 @@ export default function VillaPage() {
                         <BedDouble size={16} className="text-sunset" />
                       </div>
                       <h4 className="font-medium text-ocean text-sm mb-1">{room.name}</h4>
-                      <p className="text-xs text-stone mb-2">{room.bedType} · Piano {room.floor}</p>
+                      <p className="text-xs text-stone mb-2">{room.bedType} · {t({ it: 'Piano', en: 'Floor', ro: 'Etaj' })} {room.floor}</p>
                       <p className="text-xs text-stone leading-relaxed">{room.description}</p>
                     </div>
                   ))}
@@ -97,56 +98,51 @@ export default function VillaPage() {
 
               {/* Photos Grid */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Gli spazi</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Interno ed esterno</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Gli spazi', en: 'The spaces', ro: 'Spațiile' })}</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">{t({ it: 'Interno ed esterno', en: 'Interior and exterior', ro: 'Interior și exterior' })}</h2>
                 <div className="grid grid-cols-2 gap-3">
                   {listingData.images.gallery.slice(0, 6).map((image) => (
                     <div key={image.id} className="relative aspect-[4/3] overflow-hidden group">
                       <Image
-                        src={image.url}
-                        alt={image.alt}
-                        fill
+                        src={image.url} alt={image.alt} fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
-                        sizes="(max-width: 768px) 50vw, 33vw"
-                        loading="lazy"
+                        sizes="(max-width: 768px) 50vw, 33vw" loading="lazy"
                       />
                     </div>
                   ))}
                 </div>
                 <div className="mt-4">
                   <Link href="/gallery" className="btn-outline text-sm">
-                    Galleria completa →
+                    {t({ it: 'Galleria completa →', en: 'Full gallery →', ro: 'Galerie completă →' })}
                   </Link>
                 </div>
               </div>
 
               {/* Neighborhood */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Posizione</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Il quartiere</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Posizione', en: 'Location', ro: 'Locație' })}</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">{t({ it: 'Il quartiere', en: 'The neighborhood', ro: 'Cartierul' })}</h2>
                 <div className="divider" />
                 <VillaNeighborhood />
                 <div className="relative aspect-video bg-sand-dark overflow-hidden">
                   <iframe
                     src={`https://maps.google.com/maps?q=${listingData.location.coordinates.lat},${listingData.location.coordinates.lng}&z=13&output=embed`}
-                    className="w-full h-full border-0"
-                    loading="lazy"
-                    title="Villa location"
+                    className="w-full h-full border-0" loading="lazy" title="Villa location"
                   />
                 </div>
                 <p className="text-xs text-stone mt-3">
-                  L&apos;indirizzo esatto viene fornito dopo la conferma della prenotazione.
+                  {t({ it: "L'indirizzo esatto viene fornito dopo la conferma della prenotazione.", en: 'The exact address is provided after booking confirmation.', ro: 'Adresa exactă este furnizată după confirmarea rezervării.' })}
                 </p>
               </div>
 
-              {/* Amenities Preview */}
+              {/* Amenities */}
               <div>
-                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
-                <h2 className="font-serif text-display-sm text-ocean mb-6">Servizi</h2>
+                <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Cosa è incluso', en: "What's included", ro: 'Ce este inclus' })}</p>
+                <h2 className="font-serif text-display-sm text-ocean mb-6">{t({ it: 'Servizi', en: 'Amenities', ro: 'Facilități' })}</h2>
                 <AmenityGrid amenities={listingData.amenities} variant="compact" showAll={true} />
                 <div className="mt-6">
                   <Link href="/amenities" className="btn-outline text-sm">
-                    Tutti i servizi →
+                    {t({ it: 'Tutti i servizi →', en: 'All amenities →', ro: 'Toate facilitățile →' })}
                   </Link>
                 </div>
               </div>
@@ -155,16 +151,11 @@ export default function VillaPage() {
             {/* Booking Sidebar */}
             <div>
               <BookingWidget variant="sidebar" />
-
               <div className="mt-6 p-4 bg-sand border border-sand-dark text-center">
-                <p className="text-xs text-stone mb-3">Disponibile anche su</p>
-                <a
-                  href={listingData.airbnbUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-medium tracking-widest uppercase text-ocean hover:text-sunset transition-colors"
-                >
-                  Prenota su Airbnb →
+                <p className="text-xs text-stone mb-3">{t({ it: 'Disponibile anche su', en: 'Also available on', ro: 'Disponibil și pe' })}</p>
+                <a href={listingData.airbnbUrl} target="_blank" rel="noopener noreferrer"
+                  className="text-xs font-medium tracking-widest uppercase text-ocean hover:text-sunset transition-colors">
+                  {t({ it: 'Prenota su Airbnb →', en: 'Book on Airbnb →', ro: 'Rezervă pe Airbnb →' })}
                 </a>
               </div>
             </div>

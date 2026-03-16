@@ -52,17 +52,17 @@ export default function Hero() {
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3 sm:gap-x-8 text-white/70 text-xs tracking-widest uppercase mb-12 animate-fade-up animate-delay-300">
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.bedrooms}</span>
-            <span>Camere</span>
+            <span>{t({ it: 'Camere', en: 'Bedrooms', ro: 'Dormitoare' })}</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.bathrooms}</span>
-            <span>Bagno</span>
+            <span>{t({ it: 'Bagno', en: 'Bathroom', ro: 'Baie' })}</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
             <span className="text-sunset font-medium text-base">{listingData.rooms.maxGuests}</span>
-            <span>Ospiti</span>
+            <span>{t({ it: 'Ospiti', en: 'Guests', ro: 'Oaspeți' })}</span>
           </div>
           <div className="hidden sm:block w-px h-4 bg-white/20" />
           <div className="flex items-center gap-2">
@@ -83,7 +83,7 @@ export default function Hero() {
         className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-white/60 hover:text-white transition-colors duration-200 group"
         aria-label="Scroll down"
       >
-        <span className="text-xs tracking-widest uppercase">Scopri</span>
+        <span className="text-xs tracking-widest uppercase">{t({ it: 'Scopri', en: 'Discover', ro: 'Descoperă' })}</span>
         <ChevronDown size={18} className="animate-bounce" />
       </button>
     </section>

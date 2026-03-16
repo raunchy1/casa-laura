@@ -2,11 +2,13 @@
   "title": "Casa Laura",
   "tagline": {
     "it": "Il tuo rifugio sardo a Porto Taverna",
-    "en": "Your Sardinian retreat in Porto Taverna"
+    "en": "Your Sardinian retreat in Porto Taverna",
+    "ro": "Refugiul tău sardinian la Porto Taverna"
   },
   "subtitle": {
     "it": "Appartamento con terrazza · Porto Taverna, Olbia, Sardegna",
-    "en": "Apartment with terrace · Porto Taverna, Olbia, Sardinia"
+    "en": "Apartment with terrace · Porto Taverna, Olbia, Sardinia",
+    "ro": "Apartament cu terasă · Porto Taverna, Olbia, Sardinia"
   },
   "airbnbUrl": "https://www.airbnb.it/",
   "location": {
@@ -40,19 +42,23 @@
   "description": {
     "short": {
       "it": "Casa Laura è un appartamento accogliente a soli 2,1 km dalla spiaggia di Porto Taverna. Con 2 camere, soggiorno open space con cucina attrezzata e splendida terrazza con vista sulle colline sarde.",
-      "en": "Casa Laura is a welcoming apartment just 2.1 km from Porto Taverna beach. With 2 bedrooms, open-plan living room with equipped kitchen and a beautiful terrace with views over the Sardinian hills."
+      "en": "Casa Laura is a welcoming apartment just 2.1 km from Porto Taverna beach. With 2 bedrooms, open-plan living room with equipped kitchen and a beautiful terrace with views over the Sardinian hills.",
+      "ro": "Casa Laura este un apartament primitor la doar 2,1 km de plaja Porto Taverna. Cu 2 dormitoare, living open space cu bucătărie utilată și terasă splendidă cu vedere spre dealurile sardiene."
     },
     "full": {
       "it": "Casa Laura si trova a Porto Taverna, una delle zone più belle e tranquille del nord Sardegna, a soli 2,1 km dalla spiaggia.\n\nL'appartamento si trova al piano superiore di una tipica villetta sarda ed è dotato di 2 camere da letto (una matrimoniale e una doppia), un soggiorno con cucina open space completamente attrezzata, un bagno con bidè, doccia e lavatrice.\n\nIl vero cuore della casa è la splendida terrazza coperta con vista sulle colline verdi — perfetta per colazioni all'aperto, aperitivi al tramonto o cene rilassanti. L'appartamento è dotato di aria condizionata, Wi-Fi gratuito, TV, frigorifero e macchina del caffè.\n\nIncluso nel soggiorno: asciugamani e lenzuola. Noleggio biciclette e auto disponibile in loco.",
-      "en": "Casa Laura is located in Porto Taverna, one of the most beautiful and peaceful areas of northern Sardinia, just 2.1 km from the beach.\n\nThe apartment is on the upper floor of a typical Sardinian villa and features 2 bedrooms (one double and one twin), a living room with fully equipped open-plan kitchen, and a bathroom with bidet, shower and washing machine.\n\nThe true heart of the home is the stunning covered terrace with views over the green hills — perfect for outdoor breakfasts, sunset aperitivos or relaxing dinners. The apartment has air conditioning, free Wi-Fi, TV, refrigerator and coffee machine.\n\nIncluded in the stay: towels and bed linen. Bike rental and car rental available nearby."
+      "en": "Casa Laura is located in Porto Taverna, one of the most beautiful and peaceful areas of northern Sardinia, just 2.1 km from the beach.\n\nThe apartment is on the upper floor of a typical Sardinian villa and features 2 bedrooms (one double and one twin), a living room with fully equipped open-plan kitchen, and a bathroom with bidet, shower and washing machine.\n\nThe true heart of the home is the stunning covered terrace with views over the green hills — perfect for outdoor breakfasts, sunset aperitivos or relaxing dinners. The apartment has air conditioning, free Wi-Fi, TV, refrigerator and coffee machine.\n\nIncluded in the stay: towels and bed linen. Bike rental and car rental available nearby.",
+      "ro": "Casa Laura se află la Porto Taverna, una dintre cele mai frumoase și liniștite zone din nordul Sardiniei, la doar 2,1 km de plajă.\n\nApartamentul se află la etajul superior al unei vile tipice sardiene și dispune de 2 dormitoare (unul matrimonial și unul cu două paturi), un living cu bucătărie open space complet utilată, o baie cu bideu, duș și mașină de spălat.\n\nAdevărata inimă a casei este terasa acoperită magnifică cu vedere spre dealurile verzi — perfectă pentru micul dejun în aer liber, aperitive la apus sau cine relaxante. Apartamentul are aer condiționat, Wi-Fi gratuit, TV, frigider și espressor.\n\nInclus în sejur: prosoape și lenjerie de pat. Închiriere biciclete și mașini disponibilă în zonă."
     },
     "house": {
       "it": "L'appartamento si trova al piano superiore di una villetta tipica sarda, circondato dal verde. La terrazza coperta è il fiore all'occhiello: con vista sulle colline e atmosfera autentica, è il posto ideale per rilassarsi dopo una giornata in spiaggia.",
-      "en": "The apartment is on the upper floor of a typical Sardinian villa, surrounded by greenery. The covered terrace is the jewel in the crown: with views over the hills and an authentic atmosphere, it's the perfect place to unwind after a day at the beach."
+      "en": "The apartment is on the upper floor of a typical Sardinian villa, surrounded by greenery. The covered terrace is the jewel in the crown: with views over the hills and an authentic atmosphere, it's the perfect place to unwind after a day at the beach.",
+      "ro": "Apartamentul se află la etajul superior al unei vile tipice sardiene, înconjurat de verdeață. Terasa acoperită este bijuteria casei: cu vedere spre dealuri și atmosferă autentică, este locul ideal pentru a te relaxa după o zi la plajă."
     },
     "neighborhood": {
       "it": "Porto Taverna è una piccola frazione vicino a San Teodoro e Olbia, immersa in uno dei tratti di costa più belli del Mediterraneo. La spiaggia principale è raggiungibile a piedi. A 4,4 km si trova l'iconica Isola di Tavolara. L'aeroporto di Olbia Costa Smeralda dista solo 14 km.",
-      "en": "Porto Taverna is a small village near San Teodoro and Olbia, nestled in one of the most beautiful stretches of Mediterranean coastline. The main beach is reachable on foot. The iconic Tavolara island is 4.4 km away. Olbia Costa Smeralda airport is only 14 km away."
+      "en": "Porto Taverna is a small village near San Teodoro and Olbia, nestled in one of the most beautiful stretches of Mediterranean coastline. The main beach is reachable on foot. The iconic Tavolara island is 4.4 km away. Olbia Costa Smeralda airport is only 14 km away.",
+      "ro": "Porto Taverna este o localitate mică lângă San Teodoro și Olbia, situată pe unul dintre cele mai frumoase tronsoane de coastă mediteraneană. Plaja principală este accesibilă pe jos. Insula iconică Tavolara se află la 4,4 km. Aeroportul Olbia Costa Smeralda este la doar 14 km."
     }
   },
   "pricing": {
@@ -86,7 +92,7 @@
     { "id": "mountainview", "name": "Vista sulle colline", "icon": "Mountain", "category": "vista" }
   ],
   "images": {
-    "hero": "/images/4d5e5fc6-4ed4-4f5a-8219-32a7ccaf2789.jpeg",
+    "hero": "/images/porto-istana-murta-maria.jpg.webp",
     "gallery": [
       { "id": 1, "url": "/images/4d5e5fc6-4ed4-4f5a-8219-32a7ccaf2789.jpeg", "alt": "Terrazza con vista sulle colline", "category": "terrazza" },
       { "id": 2, "url": "/images/e3e94034-000b-4fc1-875b-09a9ff7ae965.jpeg", "alt": "Terrazza coperta con divano e tavolo", "category": "terrazza" },
@@ -102,14 +108,15 @@
     ]
   },
   "host": {
-    "name": "Claudio",
-    "avatar": "/images/616394406_10239981964397809_6318302125901867114_n.jpg",
+    "name": "Laura",
+    "avatar": "",
     "rating": 4.92,
     "reviewCount": 48,
     "responseRate": "100%",
     "responseTime": {
       "it": "Entro un'ora",
-      "en": "Within an hour"
+      "en": "Within an hour",
+      "ro": "În decurs de o oră"
     },
     "languages": ["Italiano", "Inglese"],
     "verified": true,
@@ -124,7 +131,8 @@
       "date": "Agosto 2024",
       "text": {
         "it": "Appartamento bellissimo e molto curato. La terrazza è fantastica, abbiamo passato ore lì a goderci la vista. Pulizia impeccabile e Claudio molto disponibile.",
-        "en": "Beautiful and very well-kept apartment. The terrace is fantastic, we spent hours there enjoying the view. Impeccably clean and Claudio was very helpful."
+        "en": "Beautiful and very well-kept apartment. The terrace is fantastic, we spent hours there enjoying the view. Impeccably clean and Claudio was very helpful.",
+        "ro": "Apartament superb și îngrijit. Terasa este fantastică, am petrecut ore acolo bucurându-ne de priveliște. Curățenie impecabilă și Claudio a fost foarte amabil."
       }
     },
     {
@@ -135,7 +143,8 @@
       "date": "Luglio 2024",
       "text": {
         "it": "Posizione ottima, a pochi minuti dalla spiaggia di Porto Taverna. Casa molto confortevole con tutto il necessario. Torneremo sicuramente!",
-        "en": "Excellent location, just minutes from Porto Taverna beach. Very comfortable home with everything you need. We will definitely be back!"
+        "en": "Excellent location, just minutes from Porto Taverna beach. Very comfortable home with everything you need. We will definitely be back!",
+        "ro": "Locație excelentă, la câteva minute de plaja Porto Taverna. Casă foarte confortabilă cu tot ce ai nevoie. Cu siguranță ne vom întoarce!"
       }
     },
     {
@@ -146,7 +155,8 @@
       "date": "Settembre 2024",
       "text": {
         "it": "Vacanza meravigliosa! La terrazza con vista sulle colline è il posto perfetto per fare colazione. Spiaggia a 10 minuti a piedi.",
-        "en": "Wonderful holiday! The terrace with hill views is the perfect spot for breakfast. Beach is 10 minutes walk away."
+        "en": "Wonderful holiday! The terrace with hill views is the perfect spot for breakfast. Beach is 10 minutes walk away.",
+        "ro": "Vacanță minunată! Terasa cu vedere spre dealuri este locul perfect pentru micul dejun. Plaja la 10 minute pe jos."
       }
     },
     {
@@ -157,7 +167,8 @@
       "date": "Agosto 2024",
       "text": {
         "it": "Ottimo rapporto qualità-prezzo. La casa è ben arredata, pulita e comoda. Claudio risponde subito a qualsiasi esigenza. Consigliato!",
-        "en": "Excellent value for money. Well furnished, clean and comfortable. Claudio responds immediately to any need. Highly recommended!"
+        "en": "Excellent value for money. Well furnished, clean and comfortable. Claudio responds immediately to any need. Highly recommended!",
+        "ro": "Raport calitate-preț excelent. Casă bine mobilată, curată și confortabilă. Claudio răspunde imediat la orice solicitare. Recomandat!"
       }
     },
     {
@@ -168,7 +179,8 @@
       "date": "Luglio 2024",
       "text": {
         "it": "Tutto perfetto! La terrazza coperta è un vero gioiello — ci siamo seduti lì ogni sera. Zona tranquilla e rilassante, vicina a spiagge stupende.",
-        "en": "Everything perfect! The covered terrace is a real gem — we sat there every evening. Peaceful and relaxing area, close to stunning beaches."
+        "en": "Everything perfect! The covered terrace is a real gem — we sat there every evening. Peaceful and relaxing area, close to stunning beaches.",
+        "ro": "Totul perfect! Terasa acoperită este un adevărat giuvaier — am stat acolo în fiecare seară. Zonă liniștită și relaxantă, aproape de plaje superbe."
       }
     },
     {
@@ -179,7 +191,8 @@
       "date": "Giugno 2024",
       "text": {
         "it": "Ottima sistemazione per una vacanza sarda autentica. L'isola di Tavolara si vede dall'area, uno spettacolo. Casa pulita e ben organizzata.",
-        "en": "Great accommodation for an authentic Sardinian holiday. The island of Tavolara is visible from the area, a spectacular sight. Clean and well-organised."
+        "en": "Great accommodation for an authentic Sardinian holiday. The island of Tavolara is visible from the area, a spectacular sight. Clean and well-organised.",
+        "ro": "Cazare excelentă pentru o vacanță sardiniană autentică. Insula Tavolara se vede din zonă, un spectacol. Casă curată și bine organizată."
       }
     }
   ],
@@ -188,41 +201,41 @@
       {
         "name": "Spiaggia di Porto Taverna",
         "distance": "2,1 km a piedi",
-        "description": "La spiaggia di fronte a Casa Laura: sabbia bianca finissima, acque cristalline e fondali bassi — perfetta per le famiglie con bambini.",
-        "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+        "description": { "it": "La spiaggia di fronte a Casa Laura: sabbia bianca finissima, acque cristalline e fondali bassi — perfetta per le famiglie con bambini.", "en": "The beach right in front of Casa Laura: very fine white sand, crystal clear water and shallow seabed — perfect for families with children.", "ro": "Plaja din fața Casei Laura: nisip alb foarte fin, apă cristalină și fund puțin adânc — perfectă pentru familii cu copii." },
+        "image": "/images/spiaggia porto taverna.webp"
       },
       {
         "name": "Isola di Tavolara",
         "distance": "4,4 km in barca",
-        "description": "L'iconica isola calcarea che domina il golfo di Olbia. Escursioni in barca disponibili dal porto locale, con acque turchesi mozzafiato.",
-        "image": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=80"
+        "description": { "it": "L'iconica isola calcarea che domina il golfo di Olbia. Escursioni in barca disponibili dal porto locale, con acque turchesi mozzafiato.", "en": "The iconic limestone island dominating the Gulf of Olbia. Boat trips available from the local port, with breathtaking turquoise waters.", "ro": "Insula iconică de calcar ce domină Golful Olbia. Excursii cu barca disponibile din portul local, cu ape turcoaz uluitoare." },
+        "image": "/images/isola tavolara.jpg"
       },
       {
-        "name": "Spiaggia di San Teodoro",
+        "name": "Spiaggia Cala Brandinchi",
         "distance": "12 km in auto",
-        "description": "Una delle spiagge più famose della Sardegna: chilometri di sabbia bianca, servizi completi e acque color smeraldo.",
-        "image": "https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=80"
+        "description": { "it": "Conosciuta come la 'Tahiti della Sardegna': acque turchesi cristalline, sabbia bianca finissima e natura incontaminata tra le più belle del Mediterraneo.", "en": "Known as the 'Tahiti of Sardinia': crystal turquoise waters, very fine white sand and unspoilt nature among the most beautiful in the Mediterranean.", "ro": "Cunoscută drept 'Tahiti-ul Sardiniei': ape turcoaz cristalinde, nisip alb fin și natură neafectată printre cele mai frumoase din Mediterana." },
+        "image": "/images/san teodoro.jpg"
       }
     ],
     "experiences": [
       {
-        "name": "Gite in barca",
-        "description": "Escursioni verso Tavolara, Molara e le calette nascoste del golfo di Olbia.",
+        "name": { "it": "Gite in barca", "en": "Boat trips", "ro": "Excursii cu barca" },
+        "description": { "it": "Escursioni verso Tavolara, Molara e le calette nascoste del golfo di Olbia.", "en": "Excursions to Tavolara, Molara and the hidden coves of the Gulf of Olbia.", "ro": "Excursii spre Tavolara, Molara și crikurile ascunse ale Golfului Olbia." },
         "icon": "Anchor"
       },
       {
-        "name": "Noleggio bici",
-        "description": "Esplora Porto Taverna e i dintorni su due ruote con il servizio in loco.",
+        "name": { "it": "Noleggio bici", "en": "Bike rental", "ro": "Închiriere biciclete" },
+        "description": { "it": "Esplora Porto Taverna e i dintorni su due ruote con il servizio in loco.", "en": "Explore Porto Taverna and the surroundings on two wheels with the on-site service.", "ro": "Explorează Porto Taverna și împrejurimile pe două roți cu serviciul la fața locului." },
         "icon": "TreePine"
       },
       {
-        "name": "Cucina sarda",
-        "description": "Ristoranti tipici con porceddu, culurgiones e vini locali a pochi minuti.",
+        "name": { "it": "Cucina sarda", "en": "Sardinian cuisine", "ro": "Bucătărie sardiniană" },
+        "description": { "it": "Ristoranti tipici con porceddu, culurgiones e vini locali a pochi minuti.", "en": "Typical restaurants with porceddu, culurgiones and local wines just minutes away.", "ro": "Restaurante tipice cu porceddu, culurgiones și vinuri locale la câteva minute distanță." },
         "icon": "Wine"
       },
       {
-        "name": "Snorkeling",
-        "description": "Fondali ricchi di posidonia e vita marina nelle acque limpide del golfo.",
+        "name": { "it": "Snorkeling", "en": "Snorkeling", "ro": "Snorkeling" },
+        "description": { "it": "Fondali ricchi di posidonia e vita marina nelle acque limpide del golfo.", "en": "Rich seabed with posidonia and marine life in the crystal clear waters of the gulf.", "ro": "Fund marin bogat cu posidonie și viață marină în apele limpezi ale golfului." },
         "icon": "Anchor"
       }
     ],
@@ -230,17 +243,17 @@
       {
         "name": "Porto Taverna Beach Club",
         "distance": "2 km",
-        "description": "Ristorante sul mare con pesce fresco e specialità sarde in atmosfera rilassata."
+        "description": { "it": "Ristorante sul mare con pesce fresco e specialità sarde in atmosfera rilassata.", "en": "Seafront restaurant with fresh fish and Sardinian specialities in a relaxed atmosphere.", "ro": "Restaurant la malul mării cu pește proaspăt și specialități sardiene în atmosferă relaxată." }
       },
       {
         "name": "La Terrazza di Tavolara",
         "distance": "3 km",
-        "description": "Vista panoramica sull'isola di Tavolara, ottima cucina di pesce e atmosfera romantica."
+        "description": { "it": "Vista panoramica sull'isola di Tavolara, ottima cucina di pesce e atmosfera romantica.", "en": "Panoramic view over Tavolara island, excellent fish cuisine and romantic atmosphere.", "ro": "Vedere panoramică spre insula Tavolara, bucătărie excelentă de pește și atmosferă romantică." }
       },
       {
         "name": "Sa Mandra",
         "distance": "5 km",
-        "description": "Ristorante agrituristico con prodotti locali, porceddu allo spiedo e dolci artigianali."
+        "description": { "it": "Ristorante agrituristico con prodotti locali, porceddu allo spiedo e dolci artigianali.", "en": "Farm restaurant with local products, spit-roasted porceddu and homemade desserts.", "ro": "Restaurant agro-turistic cu produse locale, porceddu la frigare și dulciuri artizanale." }
       }
     ]
   },

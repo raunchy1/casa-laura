@@ -1,3 +1,5 @@
+'use client'
+
 import Image from 'next/image'
 import Link from 'next/link'
 import { BedDouble, Bath, Users, Waves, Wifi, Wind, Sun, Eye } from 'lucide-react'
@@ -10,19 +12,22 @@ import BookingWidget from '@/components/BookingWidget'
 import HomeEditorial from '@/components/HomeEditorial'
 import HomeAboutText from '@/components/HomeAboutText'
 import listingData from '@/data/listingData.json'
-
-const highlights = [
-  { icon: BedDouble, label: `${listingData.rooms.bedrooms} Camere` },
-  { icon: Bath, label: `${listingData.rooms.bathrooms} Bagno` },
-  { icon: Users, label: `Fino a ${listingData.rooms.maxGuests} ospiti` },
-  { icon: Waves, label: '2,1 km dalla spiaggia' },
-  { icon: Eye, label: 'Vista colline' },
-  { icon: Wifi, label: 'WiFi gratuito' },
-  { icon: Wind, label: 'Aria condizionata' },
-  { icon: Sun, label: 'Terrazza coperta' },
-]
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function HomePage() {
+  const { t } = useLanguage()
+
+  const highlights = [
+    { icon: BedDouble, label: `${listingData.rooms.bedrooms} ${t({ it: 'Camere', en: 'Bedrooms', ro: 'Dormitoare' })}` },
+    { icon: Bath, label: `${listingData.rooms.bathrooms} ${t({ it: 'Bagno', en: 'Bathroom', ro: 'Baie' })}` },
+    { icon: Users, label: `${t({ it: 'Fino a', en: 'Up to', ro: 'Până la' })} ${listingData.rooms.maxGuests} ${t({ it: 'ospiti', en: 'guests', ro: 'oaspeți' })}` },
+    { icon: Waves, label: `2,1 km ${t({ it: 'dalla spiaggia', en: 'to the beach', ro: 'de plajă' })}` },
+    { icon: Eye, label: t({ it: 'Vista colline', en: 'Hill views', ro: 'Vedere spre dealuri' }) },
+    { icon: Wifi, label: t({ it: 'WiFi gratuito', en: 'Free WiFi', ro: 'WiFi gratuit' }) },
+    { icon: Wind, label: t({ it: 'Aria condizionata', en: 'Air conditioning', ro: 'Aer condiționat' }) },
+    { icon: Sun, label: t({ it: 'Terrazza coperta', en: 'Covered terrace', ro: 'Terasă acoperită' }) },
+  ]
+
   return (
     <>
       {/* Hero */}
@@ -35,12 +40,12 @@ export default function HomePage() {
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Porto Taverna, Sardegna</p>
               <h2 className="font-serif text-2xl sm:text-display-md lg:text-display-lg text-ocean mb-6 text-balance">
-                La tua vacanza<br />all&apos;insegna della tranquillità
+                {t({ it: 'La tua vacanza all\'insegna della tranquillità', en: 'Your holiday of peace and tranquility', ro: 'Vacanța ta în semn de liniște' })}
               </h2>
               <div className="divider" />
               <HomeEditorial />
               <Link href="/villa" className="btn-primary">
-                Scopri la casa
+                {t({ it: 'Scopri la casa', en: 'Discover the villa', ro: 'Descoperă casa' })}
               </Link>
             </div>
 
@@ -63,7 +68,7 @@ export default function HomePage() {
                   ))}
                 </div>
                 <p className="font-serif text-lg text-ocean">{listingData.host.rating}</p>
-                <p className="text-xs text-stone">{listingData.host.reviewCount} reviews</p>
+                <p className="text-xs text-stone">{listingData.host.reviewCount} {t({ it: 'recensioni', en: 'reviews', ro: 'recenzii' })}</p>
               </div>
             </div>
           </div>
@@ -89,11 +94,11 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="flex items-end justify-between mb-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">Gli spazi</p>
-              <h2 className="font-serif text-display-md text-ocean">Una casa da ricordare</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">{t({ it: 'Gli spazi', en: 'The spaces', ro: 'Spațiile' })}</p>
+              <h2 className="font-serif text-display-md text-ocean">{t({ it: 'Una casa da ricordare', en: 'A home to remember', ro: 'O casă de neuitat' })}</h2>
             </div>
             <Link href="/gallery" className="btn-ghost hidden sm:flex text-sm">
-              Galleria completa →
+              {t({ it: 'Galleria completa →', en: 'Full gallery →', ro: 'Galerie completă →' })}
             </Link>
           </div>
 
@@ -101,7 +106,7 @@ export default function HomePage() {
 
           <div className="mt-6 sm:hidden">
             <Link href="/gallery" className="btn-outline w-full text-center">
-              Vedi tutte le foto
+              {t({ it: 'Vedi tutte le foto', en: 'View all photos', ro: 'Vezi toate fotografiile' })}
             </Link>
           </div>
         </div>
@@ -114,48 +119,30 @@ export default function HomePage() {
             <div className="relative">
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative aspect-square overflow-hidden">
-                  <Image
-                    src={listingData.images.gallery[3].url}
-                    alt="Soggiorno"
-                    fill
-                    className="object-cover"
-                    sizes="25vw"
-                  />
+                  <Image src={listingData.images.gallery[3].url} alt="Soggiorno" fill className="object-cover" sizes="25vw" />
                 </div>
                 <div className="relative aspect-square overflow-hidden mt-8">
-                  <Image
-                    src={listingData.images.gallery[2].url}
-                    alt="Terrazza"
-                    fill
-                    className="object-cover"
-                    sizes="25vw"
-                  />
+                  <Image src={listingData.images.gallery[2].url} alt="Terrazza" fill className="object-cover" sizes="25vw" />
                 </div>
                 <div className="relative aspect-square overflow-hidden col-span-2">
-                  <Image
-                    src={listingData.images.gallery[4].url}
-                    alt="Camera matrimoniale"
-                    fill
-                    className="object-cover"
-                    sizes="50vw"
-                  />
+                  <Image src={listingData.images.gallery[4].url} alt="Camera matrimoniale" fill className="object-cover" sizes="50vw" />
                 </div>
               </div>
             </div>
 
             <div className="text-sand">
-              <p className="text-xs font-medium tracking-widest uppercase text-sand/50 mb-4">La Casa</p>
+              <p className="text-xs font-medium tracking-widest uppercase text-sand/50 mb-4">{t({ it: 'La Casa', en: 'The Villa', ro: 'Casa' })}</p>
               <h2 className="font-serif text-2xl sm:text-display-md text-sand mb-6">
-                Pensata per vivere lentamente
+                {t({ it: 'Pensata per vivere lentamente', en: 'Designed for slow living', ro: 'Concepută pentru a trăi lent' })}
               </h2>
               <div className="w-12 h-px bg-sunset mb-8" />
               <HomeAboutText />
               <div className="flex flex-wrap gap-4">
                 <Link href="/villa" className="inline-flex items-center justify-center px-6 py-3 bg-white text-ocean text-xs font-medium tracking-widest uppercase hover:bg-sand transition-colors duration-200">
-                  Scopri la casa
+                  {t({ it: 'Scopri la casa', en: 'Discover the villa', ro: 'Descoperă casa' })}
                 </Link>
                 <Link href="/amenities" className="inline-flex items-center justify-center px-6 py-3 border border-sand/30 text-sand text-xs font-medium tracking-widest uppercase hover:border-sand hover:bg-sand/10 transition-colors duration-200">
-                  Tutti i servizi
+                  {t({ it: 'Tutti i servizi', en: 'All amenities', ro: 'Toate facilitățile' })}
                 </Link>
               </div>
             </div>
@@ -168,14 +155,14 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Cosa è incluso</p>
-              <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">Tutto quello che ti serve</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Cosa è incluso', en: "What's included", ro: 'Ce este inclus' })}</p>
+              <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">{t({ it: 'Tutto quello che ti serve', en: 'Everything you need', ro: 'Tot ce ai nevoie' })}</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed mb-8">
-                Casa Laura è dotata di tutto il necessario per una vacanza perfetta: WiFi gratuito, aria condizionata, cucina completamente attrezzata, terrazza coperta, lenzuola e asciugamani inclusi.
+                {t({ it: 'Casa Laura è dotata di tutto il necessario per una vacanza perfetta: WiFi gratuito, aria condizionata, cucina completamente attrezzata, terrazza coperta, lenzuola e asciugamani inclusi.', en: 'Casa Laura has everything you need for a perfect holiday: free WiFi, air conditioning, fully equipped kitchen, covered terrace, sheets and towels included.', ro: 'Casa Laura are tot ce îți trebuie pentru o vacanță perfectă: WiFi gratuit, aer condiționat, bucătărie complet utilată, terasă acoperită, lenjerie și prosoape incluse.' })}
               </p>
               <Link href="/amenities" className="btn-primary">
-                Tutti i servizi
+                {t({ it: 'Tutti i servizi', en: 'All amenities', ro: 'Toate facilitățile' })}
               </Link>
             </div>
 
@@ -198,9 +185,9 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="flex items-end justify-between mb-12">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">Recensioni degli ospiti</p>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-3">{t({ it: 'Recensioni degli ospiti', en: 'Guest reviews', ro: 'Recenziile oaspeților' })}</p>
               <h2 className="font-serif text-2xl sm:text-display-md text-ocean">
-                Cosa dicono i nostri ospiti
+                {t({ it: 'Cosa dicono i nostri ospiti', en: 'What our guests say', ro: 'Ce spun oaspeții noștri' })}
               </h2>
               <div className="flex items-center gap-3 mt-4">
                 <div className="flex gap-0.5">
@@ -209,7 +196,7 @@ export default function HomePage() {
                   ))}
                 </div>
                 <span className="font-medium text-ocean">{listingData.host.rating}</span>
-                <span className="text-stone text-sm">· {listingData.host.reviewCount} reviews</span>
+                <span className="text-stone text-sm">· {listingData.host.reviewCount} {t({ it: 'recensioni', en: 'reviews', ro: 'recenzii' })}</span>
               </div>
             </div>
           </div>
@@ -217,13 +204,8 @@ export default function HomePage() {
           <ReviewCards reviews={listingData.reviews} limit={6} />
 
           <div className="mt-10 text-center">
-            <a
-              href={listingData.airbnbUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-outline"
-            >
-              Leggi tutte le recensioni su Airbnb
+            <a href={listingData.airbnbUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">
+              {t({ it: 'Leggi tutte le recensioni su Airbnb', en: 'Read all reviews on Airbnb', ro: 'Citește toate recenziile pe Airbnb' })}
             </a>
           </div>
         </div>
@@ -234,11 +216,11 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
             <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Il tuo host</p>
-              <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">Chi siamo</h2>
+              <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Il tuo host', en: 'Your host', ro: 'Gazda ta' })}</p>
+              <h2 className="font-serif text-2xl sm:text-display-md text-ocean mb-6">{t({ it: 'Chi siamo', en: 'About us', ro: 'Despre noi' })}</h2>
               <div className="divider" />
               <p className="text-stone text-sm leading-relaxed">
-                Benvenuti a Casa Laura! Siamo sempre disponibili per consigli su spiagge, ristoranti, gite in barca e tutto ciò che rende speciale una vacanza a Porto Taverna. La nostra priorità è che vi sentiate a casa.
+                {t({ it: 'Benvenuti a Casa Laura! Siamo sempre disponibili per consigli su spiagge, ristoranti, gite in barca e tutto ciò che rende speciale una vacanza a Porto Taverna. La nostra priorità è che vi sentiate a casa.', en: 'Welcome to Casa Laura! We are always available for advice on beaches, restaurants, boat trips and everything that makes a holiday in Porto Taverna special. Our priority is that you feel at home.', ro: 'Bine ați venit la Casa Laura! Suntem mereu disponibili pentru sfaturi despre plaje, restaurante, excursii cu barca și tot ce face specială o vacanță la Porto Taverna. Prioritatea noastră este să vă simțiți ca acasă.' })}
               </p>
             </div>
             <HostCard />
@@ -251,8 +233,8 @@ export default function HomePage() {
         <div className="container-luxury">
           <div className="max-w-3xl mx-auto">
             <div className="text-center mb-8">
-              <h2 className="font-serif text-display-sm text-ocean mb-3">Verifica disponibilità</h2>
-              <p className="text-stone text-sm">A partire da €{listingData.pricing.basePrice}/notte · minimo {listingData.pricing.minimumNights} notti</p>
+              <h2 className="font-serif text-display-sm text-ocean mb-3">{t({ it: 'Verifica disponibilità', en: 'Check availability', ro: 'Verifică disponibilitatea' })}</h2>
+              <p className="text-stone text-sm">{t({ it: 'A partire da', en: 'From', ro: 'De la' })} €{listingData.pricing.basePrice}/{t({ it: 'notte', en: 'night', ro: 'noapte' })} · {t({ it: 'minimo', en: 'minimum', ro: 'minim' })} {listingData.pricing.minimumNights} {t({ it: 'notti', en: 'nights', ro: 'nopți' })}</p>
             </div>
             <BookingWidget variant="inline" />
           </div>

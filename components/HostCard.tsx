@@ -1,6 +1,5 @@
 'use client'
 
-import Image from 'next/image'
 import { Star, Shield, MessageCircle, Clock } from 'lucide-react'
 import Link from 'next/link'
 import listingData from '@/data/listingData.json'
@@ -15,14 +14,8 @@ export default function HostCard() {
       <div className="flex flex-col sm:flex-row items-start gap-6">
         {/* Avatar */}
         <div className="relative flex-shrink-0">
-          <div className="w-20 h-20 rounded-full overflow-hidden bg-sand-dark">
-            <Image
-              src={host.avatar}
-              alt={host.name}
-              width={80}
-              height={80}
-              className="w-full h-full object-cover"
-            />
+          <div className="w-20 h-20 rounded-full bg-ocean flex items-center justify-center">
+            <span className="font-serif text-2xl text-sand">{host.name.charAt(0)}</span>
           </div>
           {host.superhost && (
             <div className="absolute -bottom-1 -right-1 w-6 h-6 bg-sunset rounded-full flex items-center justify-center">
@@ -41,7 +34,7 @@ export default function HostCard() {
               </span>
             )}
           </div>
-          <p className="text-sm text-stone mb-4">{host.reviewCount} recensioni</p>
+          <p className="text-sm text-stone mb-4">{host.reviewCount} {t({ it: 'recensioni', en: 'reviews', ro: 'recenzii' })}</p>
 
           {/* Stats */}
           <div className="grid grid-cols-3 gap-4 mb-6 py-4 border-y border-sand-dark">
@@ -50,21 +43,21 @@ export default function HostCard() {
                 <Star size={14} className="text-sunset fill-sunset" />
                 <span className="text-sm">{host.rating}</span>
               </div>
-              <p className="text-xs text-stone mt-0.5">Valutazione</p>
+              <p className="text-xs text-stone mt-0.5">{t({ it: 'Valutazione', en: 'Rating', ro: 'Evaluare' })}</p>
             </div>
             <div className="text-center">
               <p className="text-sm font-medium text-ocean">{host.responseRate}</p>
-              <p className="text-xs text-stone mt-0.5">Tasso di risposta</p>
+              <p className="text-xs text-stone mt-0.5">{t({ it: 'Tasso di risposta', en: 'Response rate', ro: 'Rată de răspuns' })}</p>
             </div>
             <div className="text-center">
               <p className="text-sm font-medium text-ocean">{t(host.responseTime)}</p>
-              <p className="text-xs text-stone mt-0.5">Tempo di risposta</p>
+              <p className="text-xs text-stone mt-0.5">{t({ it: 'Tempo di risposta', en: 'Response time', ro: 'Timp de răspuns' })}</p>
             </div>
           </div>
 
           {/* Languages */}
           <p className="text-xs text-stone mb-4">
-            <span className="font-medium text-ocean">Lingue: </span>
+            <span className="font-medium text-ocean">{t({ it: 'Lingue: ', en: 'Languages: ', ro: 'Limbi: ' })}</span>
             {host.languages.join(', ')}
           </p>
 
@@ -72,20 +65,20 @@ export default function HostCard() {
           <div className="flex flex-wrap gap-4 mb-6">
             <div className="flex items-center gap-2 text-xs text-stone">
               <Shield size={14} className="text-ocean" />
-              <span>Identità verificata</span>
+              <span>{t({ it: 'Identità verificata', en: 'Verified identity', ro: 'Identitate verificată' })}</span>
             </div>
             <div className="flex items-center gap-2 text-xs text-stone">
               <MessageCircle size={14} className="text-ocean" />
-              <span>Risponde velocemente</span>
+              <span>{t({ it: 'Risponde velocemente', en: 'Responds quickly', ro: 'Răspunde rapid' })}</span>
             </div>
             <div className="flex items-center gap-2 text-xs text-stone">
               <Clock size={14} className="text-ocean" />
-              <span>Risponde {t(host.responseTime)}</span>
+              <span>{t({ it: 'Risponde', en: 'Responds', ro: 'Răspunde' })} {t(host.responseTime)}</span>
             </div>
           </div>
 
           <Link href="/contact" className="btn-outline text-sm">
-            Contatta l&apos;host
+            {t({ it: 'Contatta l\'host', en: 'Contact the host', ro: 'Contactează gazda' })}
           </Link>
         </div>
       </div>

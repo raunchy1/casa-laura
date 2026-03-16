@@ -6,8 +6,10 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { CalendarDays, Users, Check, ExternalLink } from 'lucide-react'
 import listingData from '@/data/listingData.json'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 function BookContent() {
+  const { t } = useLanguage()
   const searchParams = useSearchParams()
   const checkIn = searchParams.get('checkIn') || ''
   const checkOut = searchParams.get('checkOut') || ''
@@ -46,10 +48,11 @@ function BookContent() {
 
   const validate = () => {
     const errs: Record<string, string> = {}
-    if (!form.firstName.trim()) errs.firstName = 'Campo obbligatorio'
-    if (!form.lastName.trim()) errs.lastName = 'Campo obbligatorio'
-    if (!form.email.match(/^[^@]+@[^@]+\.[^@]+$/)) errs.email = 'Email valida richiesta'
-    if (!form.phone.trim()) errs.phone = 'Campo obbligatorio'
+    const req = t({ it: 'Campo obbligatorio', en: 'Required field', ro: 'Câmp obligatoriu' })
+    if (!form.firstName.trim()) errs.firstName = req
+    if (!form.lastName.trim()) errs.lastName = req
+    if (!form.email.match(/^[^@]+@[^@]+\.[^@]+$/)) errs.email = t({ it: 'Email valida richiesta', en: 'Valid email required', ro: 'Email valid necesar' })
+    if (!form.phone.trim()) errs.phone = req
     return errs
   }
 
@@ -71,35 +74,35 @@ function BookContent() {
           <div className="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-6">
             <Check size={32} className="text-ocean" />
           </div>
-          <h2 className="font-serif text-display-sm text-ocean mb-4">Richiesta inviata!</h2>
+          <h2 className="font-serif text-display-sm text-ocean mb-4">{t({ it: 'Richiesta inviata!', en: 'Request sent!', ro: 'Cerere trimisă!' })}</h2>
           <p className="text-stone mb-4">
-            Grazie, {form.firstName}. La tua richiesta di prenotazione è stata ricevuta. Riceverai conferma entro 24 ore.
+            {t({ it: `Grazie, ${form.firstName}. La tua richiesta di prenotazione è stata ricevuta. Riceverai conferma entro 24 ore.`, en: `Thank you, ${form.firstName}. Your booking request has been received. You will receive confirmation within 24 hours.`, ro: `Mulțumim, ${form.firstName}. Cererea ta de rezervare a fost primită. Vei primi confirmare în termen de 24 de ore.` })}
           </p>
           <p className="text-sm text-stone mb-8">
-            Una conferma sarà inviata a <strong className="text-ocean">{form.email}</strong>.
+            {t({ it: 'Una conferma sarà inviata a', en: 'A confirmation will be sent to', ro: 'O confirmare va fi trimisă la' })} <strong className="text-ocean">{form.email}</strong>.
           </p>
           <div className="bg-white border border-sand-dark p-6 text-left mb-8">
             <div className="space-y-2 text-sm">
               <div className="flex justify-between">
-                <span className="text-stone">Arrivo</span>
+                <span className="text-stone">{t({ it: 'Arrivo', en: 'Check-in', ro: 'Sosire' })}</span>
                 <span className="text-ocean font-medium">{formatDate(checkIn)}</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-stone">Partenza</span>
+                <span className="text-stone">{t({ it: 'Partenza', en: 'Check-out', ro: 'Plecare' })}</span>
                 <span className="text-ocean font-medium">{formatDate(checkOut)}</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-stone">Ospiti</span>
+                <span className="text-stone">{t({ it: 'Ospiti', en: 'Guests', ro: 'Oaspeți' })}</span>
                 <span className="text-ocean font-medium">{form.guests}</span>
               </div>
               <div className="flex justify-between pt-2 border-t border-sand-dark font-medium">
-                <span className="text-stone">Totale</span>
+                <span className="text-stone">{t({ it: 'Totale', en: 'Total', ro: 'Total' })}</span>
                 <span className="text-ocean">€{total}</span>
               </div>
             </div>
           </div>
           <Link href="/" className="btn-primary">
-            Torna alla home
+            {t({ it: 'Torna alla home', en: 'Back to home', ro: 'Înapoi acasă' })}
           </Link>
         </div>
       </div>
@@ -110,8 +113,8 @@ function BookContent() {
     <div className="min-h-screen bg-sand pt-24">
       <div className="bg-white border-b border-sand-dark">
         <div className="container-luxury py-10">
-          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">Prenotazione</p>
-          <h1 className="font-serif text-display-md text-ocean">Prenota Casa Laura</h1>
+          <p className="text-xs font-medium tracking-widest uppercase text-stone mb-4">{t({ it: 'Prenotazione', en: 'Booking', ro: 'Rezervare' })}</p>
+          <h1 className="font-serif text-display-md text-ocean">{t({ it: 'Prenota Casa Laura', en: 'Book Casa Laura', ro: 'Rezervă Casa Laura' })}</h1>
         </div>
       </div>
 
@@ -121,9 +124,9 @@ function BookContent() {
           <div className="lg:col-span-2">
             {!checkIn || !checkOut ? (
               <div className="bg-white border border-sand-dark p-8 text-center">
-                <p className="text-stone mb-4">Seleziona prima le tue date.</p>
+                <p className="text-stone mb-4">{t({ it: 'Seleziona prima le tue date.', en: 'Please select your dates first.', ro: 'Te rugăm selectează mai întâi datele tale.' })}</p>
                 <Link href="/availability" className="btn-primary">
-                  Verifica disponibilità
+                  {t({ it: 'Verifica disponibilità', en: 'Check availability', ro: 'Verifică disponibilitatea' })}
                 </Link>
               </div>
             ) : (
@@ -132,10 +135,10 @@ function BookContent() {
                   <form onSubmit={handleSubmit} className="space-y-8">
                     {/* Personal Info */}
                     <div className="bg-white border border-sand-dark p-6">
-                      <h2 className="font-serif text-xl text-ocean mb-6">I tuoi dati</h2>
+                      <h2 className="font-serif text-xl text-ocean mb-6">{t({ it: 'I tuoi dati', en: 'Your details', ro: 'Datele tale' })}</h2>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Nome *</label>
+                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">{t({ it: 'Nome *', en: 'First name *', ro: 'Prenume *' })}</label>
                           <input
                             type="text"
                             value={form.firstName}
@@ -146,7 +149,7 @@ function BookContent() {
                           {errors.firstName && <p className="text-xs text-red-500 mt-1">{errors.firstName}</p>}
                         </div>
                         <div>
-                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Cognome *</label>
+                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">{t({ it: 'Cognome *', en: 'Last name *', ro: 'Nume *' })}</label>
                           <input
                             type="text"
                             value={form.lastName}
@@ -168,7 +171,7 @@ function BookContent() {
                           {errors.email && <p className="text-xs text-red-500 mt-1">{errors.email}</p>}
                         </div>
                         <div>
-                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Phone *</label>
+                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">{t({ it: 'Telefono *', en: 'Phone *', ro: 'Telefon *' })}</label>
                           <input
                             type="tel"
                             value={form.phone}
@@ -179,7 +182,7 @@ function BookContent() {
                           {errors.phone && <p className="text-xs text-red-500 mt-1">{errors.phone}</p>}
                         </div>
                         <div>
-                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Orario di arrivo stimato</label>
+                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">{t({ it: 'Orario di arrivo stimato', en: 'Estimated arrival time', ro: 'Ora estimată de sosire' })}</label>
                           <input
                             type="time"
                             value={form.arrivalTime}
@@ -188,37 +191,37 @@ function BookContent() {
                           />
                         </div>
                         <div>
-                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Ospiti</label>
+                          <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">{t({ it: 'Ospiti', en: 'Guests', ro: 'Oaspeți' })}</label>
                           <select
                             value={form.guests}
                             onChange={(e) => setForm(f => ({ ...f, guests: parseInt(e.target.value) }))}
                             className="input-luxury"
                           >
                             {[1,2,3,4,5,6].map(n => (
-                              <option key={n} value={n}>{n} {n === 1 ? 'ospite' : 'ospiti'}</option>
+                              <option key={n} value={n}>{n} {n === 1 ? t({ it: 'ospite', en: 'guest', ro: 'oaspete' }) : t({ it: 'ospiti', en: 'guests', ro: 'oaspeți' })}</option>
                             ))}
                           </select>
                         </div>
                       </div>
 
                       <div className="mt-4">
-                        <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">Messaggio all&apos;host (opzionale)</label>
+                        <label className="text-xs font-medium tracking-widest uppercase text-stone block mb-2">{t({ it: "Messaggio all'host (opzionale)", en: 'Message to host (optional)', ro: 'Mesaj către gazdă (opțional)' })}</label>
                         <textarea
                           value={form.message}
                           onChange={(e) => setForm(f => ({ ...f, message: e.target.value }))}
                           className="input-luxury resize-none"
                           rows={4}
-                          placeholder="Raccontaci del tuo viaggio..."
+                          placeholder={t({ it: 'Raccontaci del tuo viaggio...', en: 'Tell us about your trip...', ro: 'Spune-ne despre călătoria ta...' })}
                         />
                       </div>
                     </div>
 
                     <button type="submit" className="btn-primary w-full justify-center py-4">
-                      Rivedi prenotazione
+                      {t({ it: 'Rivedi prenotazione', en: 'Review booking', ro: 'Revizuiește rezervarea' })}
                     </button>
 
                     <p className="text-xs text-stone text-center">
-                      Continuando accetti i nostri termini di prenotazione.
+                      {t({ it: 'Continuando accetti i nostri termini di prenotazione.', en: 'By continuing you accept our booking terms.', ro: 'Continuând, accepți termenii noștri de rezervare.' })}
                     </p>
                   </form>
                 )}
@@ -226,10 +229,10 @@ function BookContent() {
                 {step === 'confirm' && (
                   <div className="space-y-6">
                     <div className="bg-white border border-sand-dark p-6">
-                      <h2 className="font-serif text-xl text-ocean mb-6">Conferma la tua prenotazione</h2>
+                      <h2 className="font-serif text-xl text-ocean mb-6">{t({ it: 'Conferma la tua prenotazione', en: 'Confirm your booking', ro: 'Confirmă rezervarea ta' })}</h2>
                       <dl className="space-y-3 text-sm">
                         <div className="flex justify-between py-2 border-b border-sand-dark">
-                          <dt className="text-stone">Nome ospite</dt>
+                          <dt className="text-stone">{t({ it: 'Nome ospite', en: 'Guest name', ro: 'Numele oaspetelui' })}</dt>
                           <dd className="text-ocean font-medium">{form.firstName} {form.lastName}</dd>
                         </div>
                         <div className="flex justify-between py-2 border-b border-sand-dark">
@@ -237,27 +240,27 @@ function BookContent() {
                           <dd className="text-ocean">{form.email}</dd>
                         </div>
                         <div className="flex justify-between py-2 border-b border-sand-dark">
-                          <dt className="text-stone">Telefono</dt>
+                          <dt className="text-stone">{t({ it: 'Telefono', en: 'Phone', ro: 'Telefon' })}</dt>
                           <dd className="text-ocean">{form.phone}</dd>
                         </div>
                         <div className="flex justify-between py-2 border-b border-sand-dark">
-                          <dt className="text-stone">Arrivo</dt>
+                          <dt className="text-stone">{t({ it: 'Arrivo', en: 'Check-in', ro: 'Sosire' })}</dt>
                           <dd className="text-ocean">{formatDate(checkIn)}</dd>
                         </div>
                         <div className="flex justify-between py-2 border-b border-sand-dark">
-                          <dt className="text-stone">Partenza</dt>
+                          <dt className="text-stone">{t({ it: 'Partenza', en: 'Check-out', ro: 'Plecare' })}</dt>
                           <dd className="text-ocean">{formatDate(checkOut)}</dd>
                         </div>
                         <div className="flex justify-between py-2 border-b border-sand-dark">
-                          <dt className="text-stone">Notti</dt>
+                          <dt className="text-stone">{t({ it: 'Notti', en: 'Nights', ro: 'Nopți' })}</dt>
                           <dd className="text-ocean">{nights}</dd>
                         </div>
                         <div className="flex justify-between py-2 border-b border-sand-dark">
-                          <dt className="text-stone">Ospiti</dt>
+                          <dt className="text-stone">{t({ it: 'Ospiti', en: 'Guests', ro: 'Oaspeți' })}</dt>
                           <dd className="text-ocean">{form.guests}</dd>
                         </div>
                         <div className="flex justify-between py-2 font-medium">
-                          <dt className="text-ocean">Totale</dt>
+                          <dt className="text-ocean">{t({ it: 'Totale', en: 'Total', ro: 'Total' })}</dt>
                           <dd className="text-ocean">€{total}</dd>
                         </div>
                       </dl>
@@ -268,13 +271,13 @@ function BookContent() {
                         onClick={() => setStep('details')}
                         className="btn-outline flex-1 justify-center"
                       >
-                        Modifica dati
+                        {t({ it: 'Modifica dati', en: 'Edit details', ro: 'Modifică datele' })}
                       </button>
                       <button
                         onClick={handleConfirm}
                         className="btn-primary flex-1 justify-center"
                       >
-                        Conferma prenotazione
+                        {t({ it: 'Conferma prenotazione', en: 'Confirm booking', ro: 'Confirmă rezervarea' })}
                       </button>
                     </div>
                   </div>
@@ -309,7 +312,7 @@ function BookContent() {
                 {nights > 0 && (
                   <div className="flex items-center gap-2 text-stone">
                     <Users size={14} className="text-sunset" />
-                    <span>{form.guests} ospiti · {nights} notti</span>
+                    <span>{form.guests} {form.guests === 1 ? t({ it: 'ospite', en: 'guest', ro: 'oaspete' }) : t({ it: 'ospiti', en: 'guests', ro: 'oaspeți' })} · {nights} {nights === 1 ? t({ it: 'notte', en: 'night', ro: 'noapte' }) : t({ it: 'notti', en: 'nights', ro: 'nopți' })}</span>
                   </div>
                 )}
               </div>
@@ -317,19 +320,19 @@ function BookContent() {
               {nights > 0 && (
                 <div className="space-y-2 text-sm border-t border-sand-dark pt-4 mb-4">
                   <div className="flex justify-between text-stone">
-                    <span>€{seasonPrice} × {nights} notti</span>
+                    <span>€{seasonPrice} × {nights} {nights === 1 ? t({ it: 'notte', en: 'night', ro: 'noapte' }) : t({ it: 'notti', en: 'nights', ro: 'nopți' })}</span>
                     <span>€{subtotal}</span>
                   </div>
                   <div className="flex justify-between text-stone">
-                    <span>Pulizie finali</span>
+                    <span>{t({ it: 'Pulizie finali', en: 'Cleaning fee', ro: 'Curățenie finală' })}</span>
                     <span>€{listingData.pricing.cleaningFee}</span>
                   </div>
                   <div className="flex justify-between text-stone">
-                    <span>Spese di servizio</span>
+                    <span>{t({ it: 'Spese di servizio', en: 'Service fee', ro: 'Taxă de serviciu' })}</span>
                     <span>€{listingData.pricing.serviceFee}</span>
                   </div>
                   <div className="flex justify-between font-medium text-ocean pt-2 border-t border-sand-dark">
-                    <span>Totale</span>
+                    <span>{t({ it: 'Totale', en: 'Total', ro: 'Total' })}</span>
                     <span>€{total}</span>
                   </div>
                 </div>
@@ -342,7 +345,7 @@ function BookContent() {
                 className="flex items-center justify-center gap-2 w-full py-3 border border-sand-dark text-ocean text-xs font-medium tracking-widest uppercase hover:bg-sand transition-colors"
               >
                 <ExternalLink size={14} />
-                Prenota via Airbnb
+                {t({ it: 'Prenota via Airbnb', en: 'Book via Airbnb', ro: 'Rezervă via Airbnb' })}
               </a>
             </div>
           </div>
@@ -354,7 +357,7 @@ function BookContent() {
 
 export default function BookPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen pt-24 flex items-center justify-center text-stone">Caricamento...</div>}>
+    <Suspense fallback={<div className="min-h-screen pt-24 flex items-center justify-center text-stone">Loading...</div>}>
       <BookContent />
     </Suspense>
   )

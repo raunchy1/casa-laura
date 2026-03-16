@@ -2,8 +2,8 @@
 
 import { createContext, useContext, useState, ReactNode } from 'react'
 
-export type Lang = 'it' | 'en'
-export type BilingualText = { it: string; en: string }
+export type Lang = 'it' | 'en' | 'ro'
+export type BilingualText = { it: string; en: string; ro: string }
 
 interface LanguageContextType {
   lang: Lang
@@ -22,7 +22,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   const t = (text: string | BilingualText): string => {
     if (typeof text === 'string') return text
-    return text[lang]
+    return text[lang] ?? text.it
   }
 
   return (
